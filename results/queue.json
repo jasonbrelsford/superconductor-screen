@@ -1,23 +1,71 @@
 [
 {
-"formula": "Er1Fe1As1H0.21N0.158O0.632",
-"parent": "Ce1Fe1As1H0.21O0.79",
+"formula": "Ce0.62Gd0.266Er0.114Fe1As1O0.5775F0.4225",
+"parent": "Ce0.62Gd0.38Fe1As1O0.825F0.175",
 "swaps": [
 [
-"O",
-"N",
-0.2
+"Gd",
+"Er",
+0.3
 ],
 [
-"Ce",
-"Er",
+"O",
+"F",
+0.3
+]
+]
+},
+{
+"formula": "Sr2Ca0.65Sm0.315Tm0.035V0.4Cu2Sn0.6O1",
+"parent": "Sr2Ca0.65Sm0.35V0.4Cu2Pb0.6O1",
+"swaps": [
+[
+"Sm",
+"Tm",
+0.1
+],
+[
+"Pb",
+"Sn",
 1.0
 ]
 ]
 },
 {
-"formula": "Ba2Ca0.6Nd0.4Cu3N1.4O5.6",
-"parent": "Ba2Ca0.6Pr0.4Cu3O7",
+"formula": "Ce0.558Gd0.38Lu0.062Fe1As1O0.66F0.34",
+"parent": "Ce0.62Gd0.38Fe1As1O0.825F0.175",
+"swaps": [
+[
+"O",
+"F",
+0.2
+],
+[
+"Ce",
+"Lu",
+0.1
+]
+]
+},
+{
+"formula": "Sr1.4Ca0.6Y1Cd0.603Cu2Hg0.067Bi0.23Pb0.1O7",
+"parent": "Sr2Y1Cd0.67Cu2Bi0.23Pb0.1O7",
+"swaps": [
+[
+"Sr",
+"Ca",
+0.3
+],
+[
+"Cd",
+"Hg",
+0.1
+]
+]
+},
+{
+"formula": "Ba1.9La0.08Nd1Lu0.02N1.372O5.488",
+"parent": "Ba1.9La0.1Nd1O6.86",
 "swaps": [
 [
 "O",
@@ -25,446 +73,270 @@
 0.2
 ],
 [
-"Pr",
+"La",
+"Lu",
+0.2
+]
+]
+},
+{
+"formula": "Sr1.4Ca0.6Er1Cu2Rh0.9O7.8",
+"parent": "Sr2Er1Cu2Ru0.9O7.8",
+"swaps": [
+[
+"Sr",
+"Ca",
+0.3
+],
+[
+"Ru",
+"Rh",
+1.0
+]
+]
+},
+{
+"formula": "Yb0.076Nd0.62Dy0.304Fe1As1O0.825F0.175",
+"parent": "La0.62Dy0.38Fe1As1O0.825F0.175",
+"swaps": [
+[
+"Dy",
+"Yb",
+0.2
+],
+[
+"La",
 "Nd",
 1.0
 ]
 ]
 },
 {
-"formula": "Sm4Fe2Te0.576As2I0.144N0.56O2.24F1.2",
-"parent": "Sm4Fe2Te0.72As2O2.8F1.2",
-"swaps": [
-[
-"Te",
-"I",
-0.2
-],
-[
-"O",
-"N",
-0.2
-]
-]
-},
-{
-"formula": "Sr2La0.8Ho0.2Cu2Hg1O4.2F1.8",
-"parent": "Sr2LaCu2HgO6",
-"swaps": [
-[
-"O",
-"F",
-0.3
-],
-[
-"La",
-"Ho",
-0.2
-]
-]
-},
-{
-"formula": "Er1Mn0.0003Fe0.9998As1O0.712F0.288",
-"parent": "La1Mn0.00025Fe0.99975As1O0.89F0.11",
-"swaps": [
-[
-"O",
-"F",
-0.2
-],
-[
-"La",
-"Er",
-1.0
-]
-]
-},
-{
-"formula": "Sr2La0.8Er0.2Cu2Hg1O4.2F1.8",
-"parent": "Sr2LaCu2HgO6",
-"swaps": [
-[
-"O",
-"F",
-0.3
-],
-[
-"La",
-"Er",
-0.2
-]
-]
-},
-{
-"formula": "Ca0.5Sm0.5Fe1As0.8P0.2F1",
-"parent": "Sr0.5Sm0.5Fe1As1F1",
-"swaps": [
-[
-"As",
-"P",
-0.2
-],
-[
-"Sr",
-"Ca",
-1.0
-]
-]
-},
-{
-"formula": "Ba2Er1Cu2Hg2O5.6F2.4",
-"parent": "Ba2YCu2(HgO4)2",
-"swaps": [
-[
-"Y",
-"Er",
-1.0
-],
-[
-"O",
-"F",
-0.3
-]
-]
-},
-{
-"formula": "Ce0.434Ho0.186Lu0.38Fe1As1O0.825F0.175",
-"parent": "Ce0.62Gd0.38Fe1As1O0.825F0.175",
+"formula": "Sr1.8Eu1.6Tm0.6Cu3O6.88F1.72",
+"parent": "Sr1.8Ce0.6Eu1.6Cu3O8.6",
 "swaps": [
 [
 "Ce",
-"Ho",
-0.3
-],
-[
-"Gd",
-"Lu",
-1.0
-]
-]
-},
-{
-"formula": "Sr1.61Ho0.39Ga0.01Cu0.99Sb1.8Pb0.2O1",
-"parent": "Sr1.61La0.39Ga0.01Cu0.99Bi1.8Pb0.2O1",
-"swaps": [
-[
-"Bi",
-"Sb",
-1.0
-],
-[
-"La",
-"Ho",
-1.0
-]
-]
-},
-{
-"formula": "La0.496Gd0.038Dy0.342Er0.124Fe1As1O0.825F0.175",
-"parent": "La0.62Dy0.38Fe1As1O0.825F0.175",
-"swaps": [
-[
-"La",
-"Er",
-0.2
-],
-[
-"Dy",
-"Gd",
-0.1
-]
-]
-},
-{
-"formula": "Sr2Ca0.65Gd0.35Tl0.18V0.4Cu1.4Ag0.6Pb0.42O1",
-"parent": "Sr2Ca0.65Gd0.35V0.4Cu2Pb0.6O1",
-"swaps": [
-[
-"Cu",
-"Ag",
-0.3
-],
-[
-"Pb",
-"Tl",
-0.3
-]
-]
-},
-{
-"formula": "Dy0.38Er0.62Fe1As1N0.2475O0.5775F0.175",
-"parent": "La0.62Dy0.38Fe1As1O0.825F0.175",
-"swaps": [
-[
-"La",
-"Er",
+"Tm",
 1.0
 ],
 [
 "O",
-"N",
-0.3
+"F",
+0.2
 ]
 ]
 },
 {
-"formula": "Sr2Er1Cu2Os0.27Ru0.63N1.56O6.24",
+"formula": "Ce0.8Er0.2Fe1As1H0.21O0.632F0.158",
+"parent": "Ce1Fe1As1H0.21O0.79",
+"swaps": [
+[
+"Ce",
+"Er",
+0.2
+],
+[
+"O",
+"F",
+0.2
+]
+]
+},
+{
+"formula": "Sr2Er1Cu2Os0.9O7.02F0.78",
 "parent": "Sr2Er1Cu2Ru0.9O7.8",
 "swaps": [
 [
 "Ru",
 "Os",
-0.3
+1.0
 ],
 [
 "O",
-"N",
-0.2
+"F",
+0.1
 ]
 ]
 },
 {
-"formula": "Ce0.8Ho0.2Fe1As1N0.17O0.68",
-"parent": "Ce1Fe1As1O0.85",
+"formula": "Tb0.8Ho0.2Fe1As1N0.085O0.765",
+"parent": "Tb1Fe1As1O0.85",
 "swaps": [
 [
-"Ce",
+"O",
+"N",
+0.1
+],
+[
+"Tb",
 "Ho",
 0.2
-],
-[
-"O",
-"N",
-0.2
 ]
 ]
 },
 {
-"formula": "Ba1Ca1Sm0.8Gd0.2Cu3O5.6F1.4",
-"parent": "BaCaSmCu3O7",
+"formula": "Sr3.2Ca0.8V0.06Cr0.54Cu2Hg0.4C1O9",
+"parent": "Sr4Cr0.6Cu2Hg0.4C1O9",
 "swaps": [
 [
-"O",
-"F",
-0.2
-],
-[
-"Sm",
-"Gd",
-0.2
-]
-]
-},
-{
-"formula": "Li0.1H0.9C61Br2.4Cl0.6",
-"parent": "HC61Br3",
-"swaps": [
-[
-"Br",
-"Cl",
-0.2
-],
-[
-"H",
-"Li",
+"Cr",
+"V",
 0.1
-]
-]
-},
-{
-"formula": "Ba1Ca1Sm0.9Lu0.1Cu3S1.4O5.6",
-"parent": "BaCaSmCu3O7",
-"swaps": [
-[
-"O",
-"S",
-0.2
-],
-[
-"Sm",
-"Lu",
-0.1
-]
-]
-},
-{
-"formula": "La0.1Nd0.9Fe0.98As1Ru0.02O0.623F0.377",
-"parent": "Nd1Fe0.98As1Ru0.02O0.89F0.11",
-"swaps": [
-[
-"Nd",
-"La",
-0.1
-],
-[
-"O",
-"F",
-0.3
-]
-]
-},
-{
-"formula": "Ba0.5Ca1.5Nd1Cu1.995Ag0.855Mo0.15O1",
-"parent": "Ba0.5Sr1.5Nd1Cu2.85Mo0.15O1",
-"swaps": [
-[
-"Cu",
-"Ag",
-0.3
 ],
 [
 "Sr",
 "Ca",
-1.0
-]
-]
-},
-{
-"formula": "Sr0.4Ca0.1Pr0.05Sm0.45Fe1As1F1",
-"parent": "Sr0.5Sm0.5Fe1As1F1",
-"swaps": [
-[
-"Sr",
-"Ca",
-0.2
-],
-[
-"Sm",
-"Pr",
-0.1
-]
-]
-},
-{
-"formula": "Sr2Nd0.072Gd0.91Lu0.018Cu2Ru1O5.6F2.4",
-"parent": "Sr2Nd0.09Gd0.91Cu2Ru1O8",
-"swaps": [
-[
-"O",
-"F",
-0.3
-],
-[
-"Nd",
-"Lu",
 0.2
 ]
 ]
 },
 {
-"formula": "Dy0.2Ho0.8Fe1As1S0.27O0.63F0.1",
+"formula": "Ho0.9Er0.1Fe1As1N0.27O0.63F0.1",
 "parent": "Ho1Fe1As1O0.9F0.1",
 "swaps": [
 [
-"Ho",
-"Dy",
-0.2
+"O",
+"N",
+0.3
 ],
 [
-"O",
-"S",
-0.3
+"Ho",
+"Er",
+0.1
 ]
 ]
 },
 {
-"formula": "Ba0.54Sr1.26Ca1Yb0.2Tl0.9Fe0.01Cu1.99Bi0.1O5.6F1.4",
-"parent": "Sr1.8Ca1Yb0.2Tl0.9Fe0.01Cu1.99Bi0.1O7",
+"formula": "Sr2Ca1Co0.04Cu1.96Bi1.44Pb0.56N1.6O6.4",
+"parent": "Sr2Ca1Co0.04Cu1.96Bi1.8Pb0.2O8",
 "swaps": [
 [
-"Sr",
-"Ba",
-0.3
+"O",
+"N",
+0.2
 ],
 [
-"O",
-"F",
+"Bi",
+"Pb",
 0.2
 ]
 ]
 },
 {
-"formula": "La0.5Sm0.15Y0.35Fe1As1O0.42F0.18",
+"formula": "Nd0.5Y0.4Tm0.1Fe1As1O0.6",
 "parent": "La0.5Y0.5Fe1As1O0.6",
 "swaps": [
 [
 "Y",
-"Sm",
-0.3
+"Tm",
+0.2
 ],
-[
-"O",
-"F",
-0.3
-]
-]
-},
-{
-"formula": "Ba0.5Sr1La0.45Gd0.05Cu2Pb1N1.8O4.2",
-"parent": "Ba0.5Sr1La0.5Cu2Pb1O6",
-"swaps": [
 [
 "La",
-"Gd",
-0.1
-],
-[
-"O",
-"N",
-0.3
-]
-]
-},
-{
-"formula": "Nd1Fe1As0.8P0.18N0.02O0.63F0.37",
-"parent": "Nd1Fe1As0.8P0.2O0.9F0.1",
-"swaps": [
-[
-"O",
-"F",
-0.3
-],
-[
-"P",
-"N",
-0.1
-]
-]
-},
-{
-"formula": "Sr1.47Y0.74Mg0.79Cu2.78S0.22O7",
-"parent": "Sr2.1Ca0.16Y0.74Cu2.78S0.22O7",
-"swaps": [
-[
-"Sr",
-"Ca",
-0.3
-],
-[
-"Ca",
-"Mg",
+"Nd",
 1.0
 ]
 ]
 },
 {
-"formula": "Pr0.9Sm0.1Fe1As0.9P0.1O0.63F0.37",
-"parent": "Pr1Fe1As0.9P0.1O0.9F0.1",
+"formula": "Ba0.6Sr1.4Er1Cu2Os0.9O7.8",
+"parent": "Sr2Er1Cu2Ru0.9O7.8",
 "swaps": [
 [
-"O",
-"F",
-0.3
+"Ru",
+"Os",
+1.0
 ],
 [
-"Pr",
-"Sm",
-0.1
+"Sr",
+"Ba",
+0.3
 ]
 ]
 },
 {
-"formula": "Ca1.5La0.5Zn0.0045Ga0.0005Cu0.995Bi2O6",
+"formula": "Tb0.9Lu0.1Fe1As1O0.63F0.37",
+"parent": "Tb1Fe1As1O0.9F0.1",
+"swaps": [
+[
+"Tb",
+"Lu",
+0.1
+],
+[
+"O",
+"F",
+0.3
+]
+]
+},
+{
+"formula": "Sr2La1Cu2Hg0.8Au0.2O4.8F1.2",
+"parent": "Sr2LaCu2HgO6",
+"swaps": [
+[
+"Hg",
+"Au",
+0.2
+],
+[
+"O",
+"F",
+0.2
+]
+]
+},
+{
+"formula": "Ba1.9La0.1Nd0.9Eu0.1N2.058O4.802",
+"parent": "Ba1.9La0.1Nd1O6.86",
+"swaps": [
+[
+"Nd",
+"Eu",
+0.1
+],
+[
+"O",
+"N",
+0.3
+]
+]
+},
+{
+"formula": "Sr2.8Ca1.2Cr0.6Cu2Hg0.4C1S1.8O7.2",
+"parent": "Sr4Cr0.6Cu2Hg0.4C1O9",
+"swaps": [
+[
+"O",
+"S",
+0.2
+],
+[
+"Sr",
+"Ca",
+0.3
+]
+]
+},
+{
+"formula": "Ca0.6La0.4Fe1As0.8Se0.2F1",
+"parent": "Sr0.6La0.4Fe1As1F1",
+"swaps": [
+[
+"As",
+"Se",
+0.2
+],
+[
+"Sr",
+"Ca",
+1.0
+]
+]
+},
+{
+"formula": "Ca1.5La0.35Tb0.15Zn0.005Cu0.995Bi2O6",
 "parent": "Sr1.5La0.5Zn0.005Cu0.995Bi2O6",
 "swaps": [
 [
@@ -473,121 +345,153 @@
 1.0
 ],
 [
-"Zn",
-"Ga",
-0.1
-]
-]
-},
-{
-"formula": "Ca0.4Pr0.42Dy0.18Fe1Ge1F1",
-"parent": "Ca0.4Pr0.6Fe1As1F1",
-"swaps": [
-[
-"As",
-"Ge",
-1.0
-],
-[
-"Pr",
-"Dy",
+"La",
+"Tb",
 0.3
 ]
 ]
 },
 {
-"formula": "Sr1.6Ca0.4Yb0.1Ce0.4Gd1.5Cu2Hg0.5Pb0.5O1",
-"parent": "Sr2Ce0.5Gd1.5Cu2Hg0.5Pb0.5O1",
+"formula": "La0.045Nd0.005Y0.95Fe1As1H0.15S0.1O0.9",
+"parent": "La0.05Y0.95Fe1As1H0.15O1",
 "swaps": [
-[
-"Ce",
-"Yb",
-0.2
-],
-[
-"Sr",
-"Ca",
-0.2
-]
-]
-},
-{
-"formula": "La0.45Gd0.05Er0.5Fe1As1O0.85F0.15",
-"parent": "La0.5Y0.5Fe1As1O0.85F0.15",
-"swaps": [
-[
-"Y",
-"Er",
-1.0
-],
 [
 "La",
-"Gd",
+"Nd",
 0.1
-]
-]
-},
-{
-"formula": "Ba1.75Yb0.1Ce0.4Eu1.75Tl1Cu2O7.2F1.8",
-"parent": "Ba1.75Ce0.5Eu1.75Tl1Cu2O9",
-"swaps": [
-[
-"Ce",
-"Yb",
-0.2
 ],
-[
-"O",
-"F",
-0.2
-]
-]
-},
-{
-"formula": "Ba1.9La0.1Nd0.8Y0.2S0.686O6.174",
-"parent": "Ba1.9La0.1Nd1O6.86",
-"swaps": [
 [
 "O",
 "S",
 0.1
+]
+]
+},
+{
+"formula": "Ba1.75Ce0.5Eu1.4Dy0.35Tl1Cu2O7.2F1.8",
+"parent": "Ba1.75Ce0.5Eu1.75Tl1Cu2O9",
+"swaps": [
+[
+"Eu",
+"Dy",
+0.2
 ],
 [
-"Nd",
-"Y",
+"O",
+"F",
 0.2
 ]
 ]
 },
 {
-"formula": "Ba2Yb0.3Sm0.7Ta0.8Cu2Sn0.2O8",
-"parent": "Sr2Sm1Ta0.8Cu2Sn0.2O8",
+"formula": "Li0.025Ca0.095Mg0.855Al0.02Si0.005B2",
+"parent": "Li0.025Mg0.95Al0.025B2",
 "swaps": [
 [
-"Sm",
-"Yb",
-0.3
+"Mg",
+"Ca",
+0.1
 ],
 [
-"Sr",
-"Ba",
-1.0
+"Al",
+"Si",
+0.2
 ]
 ]
 },
 {
-"formula": "Nd1Mn0.01Fe0.99As1Cl0.0199O0.801F0.1791",
-"parent": "Nd1Mn0.01Fe0.99As1O0.89F0.11",
+"formula": "Ba1.75Ce0.35Pr0.15Eu1.75Tl1Cu2O7.2F1.8",
+"parent": "Ba1.75Ce0.5Eu1.75Tl1Cu2O9",
 "swaps": [
+[
+"Ce",
+"Pr",
+0.3
+],
 [
 "O",
 "F",
+0.2
+]
+]
+},
+{
+"formula": "Nd1Fe0.99Ni0.009As1Pd0.001O0.88F0.12",
+"parent": "Sm1Fe0.99Ni0.01As1O0.88F0.12",
+"swaps": [
+[
+"Sm",
+"Nd",
+1.0
+],
+[
+"Ni",
+"Pd",
+0.1
+]
+]
+},
+{
+"formula": "Sr2Ca0.6Ho0.28Tm0.12Al1Cu2S1.4O5.6",
+"parent": "Sr2Ca0.6Ho0.4Al1Cu2O7",
+"swaps": [
+[
+"Ho",
+"Tm",
+0.3
+],
+[
+"O",
+"S",
+0.2
+]
+]
+},
+{
+"formula": "Ho1Fe1Sb0.18As0.72P0.1O0.9F0.1",
+"parent": "Pr1Fe1As0.9P0.1O0.9F0.1",
+"swaps": [
+[
+"Pr",
+"Ho",
+1.0
+],
+[
+"As",
+"Sb",
+0.2
+]
+]
+},
+{
+"formula": "Sr2Ce1.608Nd0.99Dy0.402Cu2.75Mo0.25O8.8F2.2",
+"parent": "Sr2Ce2.01Nd0.99Cu2.75Mo0.25O11",
+"swaps": [
+[
+"Ce",
+"Dy",
+0.2
+],
+[
+"O",
+"F",
+0.2
+]
+]
+},
+{
+"formula": "Ca0.6La0.4Fe1Ge0.1As0.9F1",
+"parent": "Sr0.6La0.4Fe1As1F1",
+"swaps": [
+[
+"As",
+"Ge",
 0.1
 ],
 [
-"F",
-"Cl",
-0.1
+"Sr",
+"Ca",
+1.0
 ]
 ]
 },
@@ -596,105 +500,41 @@
 "parent": "Sr2Ca1Co0.04Cu1.96Bi1.8Pb0.2O8",
 "swaps": [
 [
-"Ca",
-"Sr",
-0.2
-],
-[
 "O",
 "F",
 0.2
-]
-]
-},
-{
-"formula": "La0.05Sm0.095Y0.855Fe1As1H0.15N0.2O0.8",
-"parent": "La0.05Y0.95Fe1As1H0.15O1",
-"swaps": [
-[
-"O",
-"N",
-0.2
 ],
 [
-"Y",
-"Sm",
-0.1
-]
-]
-},
-{
-"formula": "Sr0.875Ca0.375La0.75Cu0.7Ag0.3Hg0.5Bi0.5O5",
-"parent": "Sr1.25La0.75Cu1Hg0.5Bi0.5O5",
-"swaps": [
-[
-"Cu",
-"Ag",
-0.3
-],
-[
-"Sr",
 "Ca",
-0.3
-]
-]
-},
-{
-"formula": "Sm0.8Lu0.2Fe1As1N0.1O0.9F0.5",
-"parent": "Sm1Fe1As1O1F0.5",
-"swaps": [
-[
-"O",
-"N",
-0.1
-],
-[
-"Sm",
-"Lu",
+"Sr",
 0.2
 ]
 ]
 },
 {
-"formula": "Sr2Sm0.315Y0.035Mg0.65V0.4Cu2Pb0.6O1",
-"parent": "Sr2Ca0.65Sm0.35V0.4Cu2Pb0.6O1",
+"formula": "Ca0.7La0.0375Pr0.0875Mg0.175Fe2As2",
+"parent": "Ca0.875Pr0.125Fe2As2",
 "swaps": [
 [
-"Sm",
-"Y",
-0.1
+"Pr",
+"La",
+0.3
 ],
 [
 "Ca",
 "Mg",
-1.0
-]
-]
-},
-{
-"formula": "Ca0.891La0.0981Yb0.0109Fe2Sb0.4As1.6",
-"parent": "Ca0.891La0.109Fe2As2",
-"swaps": [
-[
-"As",
-"Sb",
 0.2
-],
-[
-"La",
-"Yb",
-0.1
 ]
 ]
 },
 {
-"formula": "Ba1.3Sr0.7Ca0.5Pr0.5Cu2.6Si0.04C0.36O5.6F1.4",
-"parent": "Ba1.3Sr0.7Ca0.5Pr0.5Cu2.6C0.4O7",
+"formula": "Ba1.75Ce0.35Eu1.75Ho0.15Tl1Cu2O7.2F1.8",
+"parent": "Ba1.75Ce0.5Eu1.75Tl1Cu2O9",
 "swaps": [
 [
-"C",
-"Si",
-0.1
+"Ce",
+"Ho",
+0.3
 ],
 [
 "O",
@@ -704,367 +544,79 @@
 ]
 },
 {
-"formula": "La0.035Nd0.015Y0.95Fe1As1H0.15S0.2O0.8",
-"parent": "La0.05Y0.95Fe1As1H0.15O1",
+"formula": "Gd1Fe0.985As1Ru0.015S0.267O0.623F0.11",
+"parent": "La1Fe0.985As1Ru0.015O0.89F0.11",
 "swaps": [
-[
-"La",
-"Nd",
-0.3
-],
 [
 "O",
 "S",
-0.2
-]
-]
-},
-{
-"formula": "Sr1.25La0.6Ho0.15Cu1Bi0.5Au0.5O5",
-"parent": "Sr1.25La0.75Cu1Hg0.5Bi0.5O5",
-"swaps": [
-[
-"Hg",
-"Au",
-1.0
+0.3
 ],
 [
 "La",
-"Ho",
-0.2
-]
-]
-},
-{
-"formula": "K0.021Na0.049Ca0.093Mg0.837B2",
-"parent": "Na0.07Mg0.93B2",
-"swaps": [
-[
-"Na",
-"K",
-0.3
-],
-[
-"Mg",
-"Ca",
-0.1
-]
-]
-},
-{
-"formula": "Ba1Sr1Yb1Fe0.5Cu2Ag0.5N2.2296O5.2024",
-"parent": "Ba1Sr1Yb1Fe0.5Cu2.5O7.432",
-"swaps": [
-[
-"Cu",
-"Ag",
-0.2
-],
-[
-"O",
-"N",
-0.3
-]
-]
-},
-{
-"formula": "Ca0.8Mg0.2Fe1Ge1H0.2F0.8",
-"parent": "Ca1Fe1As1H0.2F0.8",
-"swaps": [
-[
-"As",
-"Ge",
-1.0
-],
-[
-"Ca",
-"Mg",
-0.2
-]
-]
-},
-{
-"formula": "Sr2Yb0.39Ce0.7Y0.91Ti0.25Cu1.925Ag0.825O8.71",
-"parent": "Sr2Ce0.7Y1.3Ti0.25Cu2.75O8.71",
-"swaps": [
-[
-"Cu",
-"Ag",
-0.3
-],
-[
-"Y",
-"Yb",
-0.3
-]
-]
-},
-{
-"formula": "Sr0.6Dy0.4Fe1Ge0.2As0.8F1",
-"parent": "Sr0.6La0.4Fe1As1F1",
-"swaps": [
-[
-"As",
-"Ge",
-0.2
-],
-[
-"La",
-"Dy",
+"Gd",
 1.0
 ]
 ]
 },
 {
-"formula": "Ba2Ca0.3Y0.7Cu2Rh1O7",
-"parent": "Sr2Ca0.3Y0.7Co1Cu2O7",
+"formula": "Ba0.2Sr1.8La1Cu2Hg1N1.8O4.2",
+"parent": "Sr2LaCu2HgO6",
 "swaps": [
-[
-"Co",
-"Rh",
-1.0
-],
 [
 "Sr",
 "Ba",
-1.0
-]
-]
-},
-{
-"formula": "Sr0.48Ca0.12La0.36Lu0.04Fe1As1F1",
-"parent": "Sr0.6La0.4Fe1As1F1",
-"swaps": [
-[
-"Sr",
-"Ca",
-0.2
-],
-[
-"La",
-"Lu",
 0.1
-]
-]
-},
-{
-"formula": "Ba1.3Sr0.7Ca0.5Pr0.45Eu0.05Cu2.6C0.4O4.9F2.1",
-"parent": "Ba1.3Sr0.7Ca0.5Pr0.5Cu2.6C0.4O7",
-"swaps": [
-[
-"O",
-"F",
-0.3
 ],
-[
-"Pr",
-"Eu",
-0.1
-]
-]
-},
-{
-"formula": "Ca6Ti2.412Al1.32V0.268Fe2Sb0.6As1.4O12",
-"parent": "Ca6Ti2.68Al1.32Fe2As2O12",
-"swaps": [
-[
-"As",
-"Sb",
-0.3
-],
-[
-"Ti",
-"V",
-0.1
-]
-]
-},
-{
-"formula": "Ba1Sr1Y1Cu2.8N1O3.2",
-"parent": "Ba1Sr1Y1Cu2.8P0.2O4",
-"swaps": [
 [
 "O",
 "N",
-0.2
+0.3
+]
+]
+},
+{
+"formula": "Gd1Fe1Si0.03As0.9P0.07O0.9F0.1",
+"parent": "Pr1Fe1As0.9P0.1O0.9F0.1",
+"swaps": [
+[
+"Pr",
+"Gd",
+1.0
 ],
 [
 "P",
-"N",
-1.0
-]
-]
-},
-{
-"formula": "Ce0.2Sm0.8Fe1As1S0.2O0.8F0.5",
-"parent": "Sm1Fe1As1O1F0.5",
-"swaps": [
-[
-"O",
-"S",
-0.2
-],
-[
-"Sm",
-"Ce",
-0.2
-]
-]
-},
-{
-"formula": "Ba2Nd0.35Eu1.65Cu2Bi1.2Pb0.8O1",
-"parent": "Sr2Ce0.35Eu1.65Cu2Bi1.2Pb0.8O1",
-"swaps": [
-[
-"Ce",
-"Nd",
-1.0
-],
-[
-"Sr",
-"Ba",
-1.0
-]
-]
-},
-{
-"formula": "Ca0.756La0.16Mg0.084Fe1Sb0.597As1.393P0.01",
-"parent": "Ca0.84La0.16Fe1As1.99P0.01",
-"swaps": [
-[
-"As",
-"Sb",
+"Si",
 0.3
-],
-[
-"Ca",
-"Mg",
-0.1
 ]
 ]
 },
 {
-"formula": "Ba2Ce0.5Pr1.5Ti1Cu1O10",
+"formula": "Sr2Eu1.5Lu0.5Ti1Cu1O7F3",
 "parent": "Sr2Ce0.5Eu1.5Ti1Cu1O10",
 "swaps": [
 [
-"Eu",
-"Pr",
+"Ce",
+"Lu",
 1.0
 ],
 [
-"Sr",
-"Ba",
-1.0
-]
-]
-},
-{
-"formula": "Sm0.7Gd0.3Fe1As1S0.3O0.7F0.5",
-"parent": "Sm1Fe1As1O1F0.5",
-"swaps": [
-[
-"Sm",
-"Gd",
-0.3
-],
-[
-"O",
-"S",
-0.3
-]
-]
-},
-{
-"formula": "K0.3Sr1.7Zn0.3Cu0.7Cl2O2",
-"parent": "K0.3Ca1.7Cu1Cl2O2",
-"swaps": [
-[
-"Ca",
-"Sr",
-1.0
-],
-[
-"Cu",
-"Zn",
-0.3
-]
-]
-},
-{
-"formula": "Sm0.9Eu0.1Fe0.95As1Ru0.05O0.68F0.32",
-"parent": "Sm1Fe0.95As1Ru0.05O0.85F0.15",
-"swaps": [
-[
 "O",
 "F",
-0.2
-],
-[
-"Sm",
-"Eu",
-0.1
-]
-]
-},
-{
-"formula": "Sr1.4Ca0.6Gd1Cu2Ir0.02Ru0.98N2.4O5.6",
-"parent": "Sr2Gd1Cu2Ir0.02Ru0.98O8",
-"swaps": [
-[
-"Sr",
-"Ca",
-0.3
-],
-[
-"O",
-"N",
 0.3
 ]
 ]
 },
 {
-"formula": "Nd1Fe1As0.8P0.2Cl0.056O0.72F0.224",
-"parent": "Nd1Fe1As0.8P0.2O0.9F0.1",
+"formula": "Ca0.8La0.16Tm0.04Fe1Sb0.1As0.9H1",
+"parent": "Ca0.8La0.2Fe1As1H1",
 "swaps": [
 [
-"O",
-"F",
-0.2
-],
-[
-"F",
-"Cl",
-0.2
-]
-]
-},
-{
-"formula": "Ba1Sr1Y0.8Tm0.2Cu2.8P0.2N1.2O2.8",
-"parent": "Ba1Sr1Y1Cu2.8P0.2O4",
-"swaps": [
-[
-"Y",
+"La",
 "Tm",
 0.2
 ],
 [
-"O",
-"N",
-0.3
-]
-]
-},
-{
-"formula": "Ca0.78Ce0.154Ho0.066Fe2Sb0.2As1.8",
-"parent": "Ca0.78Ce0.22Fe2As2",
-"swaps": [
-[
-"Ce",
-"Ho",
-0.3
-],
-[
 "As",
 "Sb",
 0.1
@@ -1072,296 +624,131 @@
 ]
 },
 {
-"formula": "Ba1Sr1Yb1Fe0.5Cu2Ni0.5O5.2024F2.2296",
+"formula": "Ba1Sr1Yb1Co0.5Cu2.5N1.4864O5.9456",
 "parent": "Ba1Sr1Yb1Fe0.5Cu2.5O7.432",
 "swaps": [
 [
 "O",
+"N",
+0.2
+],
+[
+"Fe",
+"Co",
+1.0
+]
+]
+},
+{
+"formula": "Pr1Fe1Si0.03As0.9P0.07O0.72F0.28",
+"parent": "Pr1Fe1As0.9P0.1O0.9F0.1",
+"swaps": [
+[
+"O",
 "F",
+0.2
+],
+[
+"P",
+"Si",
 0.3
-],
-[
-"Cu",
-"Ni",
-0.2
 ]
 ]
 },
 {
-"formula": "Sm0.8Er0.2Fe1As1S0.2O0.8F0.5",
-"parent": "Sm1Fe1As1O1F0.5",
-"swaps": [
-[
-"O",
-"S",
-0.2
-],
-[
-"Sm",
-"Er",
-0.2
-]
-]
-},
-{
-"formula": "Sr2Ce0.45Eu1.5Lu0.05Ti1Cu1O8F2",
-"parent": "Sr2Ce0.5Eu1.5Ti1Cu1O10",
-"swaps": [
-[
-"Ce",
-"Lu",
-0.1
-],
-[
-"O",
-"F",
-0.2
-]
-]
-},
-{
-"formula": "Sm0.8Y0.2Fe0.95As1Os0.05O0.85F0.15",
-"parent": "Sm1Fe0.95As1Ru0.05O0.85F0.15",
-"swaps": [
-[
-"Ru",
-"Os",
-1.0
-],
-[
-"Sm",
-"Y",
-0.2
-]
-]
-},
-{
-"formula": "Ba1.8Ce0.6Eu1.6Tl0.1Cd0.5Cu2Pb0.4O1",
-"parent": "Sr1.8Ce0.6Eu1.6Cd0.5Cu2Pb0.5O1",
-"swaps": [
-[
-"Pb",
-"Tl",
-0.2
-],
-[
-"Sr",
-"Ba",
-1.0
-]
-]
-},
-{
-"formula": "Ca4.8Mg1.2Ti2.68Fe2B1.32As2O12",
-"parent": "Ca6Ti2.68Al1.32Fe2As2O12",
-"swaps": [
-[
-"Al",
-"B",
-1.0
-],
-[
-"Ca",
-"Mg",
-0.2
-]
-]
-},
-{
-"formula": "Sr2Lu1Nb0.9Cu2.1O6.32F1.58",
+"formula": "Sr2Y1Zr0.9Cu2.1O5.53F2.37",
 "parent": "Sr2Y1Nb0.9Cu2.1O7.9",
 "swaps": [
 [
 "O",
 "F",
-0.2
+0.3
 ],
 [
-"Y",
-"Lu",
+"Nb",
+"Zr",
 1.0
 ]
 ]
 },
 {
-"formula": "Sm1Ga0.05Fe0.95Ge0.2As0.8O0.8F0.2",
-"parent": "Sm1Zn0.05Fe0.95As1O0.8F0.2",
+"formula": "Tm1Fe1As0.8P0.2S0.09O0.81F0.1",
+"parent": "Nd1Fe1As0.8P0.2O0.9F0.1",
 "swaps": [
 [
-"Zn",
-"Ga",
+"Nd",
+"Tm",
 1.0
+],
+[
+"O",
+"S",
+0.1
+]
+]
+},
+{
+"formula": "Sr1.75Nd0.25Eu1.5Ho0.5Cu2.5Pb0.5S1.8O7.2",
+"parent": "Sr1.75Ce0.5Nd0.25Eu1.5Cu2.5Pb0.5O9",
+"swaps": [
+[
+"O",
+"S",
+0.2
+],
+[
+"Ce",
+"Ho",
+1.0
+]
+]
+},
+{
+"formula": "Ce0.8Er0.2Fe1Ge0.1As0.9O0.89F0.11",
+"parent": "Ce1Fe1As1O0.89F0.11",
+"swaps": [
+[
+"Ce",
+"Er",
+0.2
 ],
 [
 "As",
 "Ge",
-0.2
-]
-]
-},
-{
-"formula": "Sr7.2Ca0.8Cu4Bi2N3O21",
-"parent": "Sr8Cu4Bi2(CO7)3",
-"swaps": [
-[
-"C",
-"N",
-1.0
-],
-[
-"Sr",
-"Ca",
 0.1
 ]
 ]
 },
 {
-"formula": "Ca8.85La0.92Nd0.23Fe10Sb3.6As14.4Pt3",
-"parent": "Ca8.85La1.15Fe10As18Pt3",
+"formula": "Sr1La1Y0.45Ho0.05Cu2Bi0.5O4.228F1.812",
+"parent": "Sr1La1Y0.5Cu2Bi0.5O6.04",
 "swaps": [
 [
-"La",
-"Nd",
-0.2
-],
-[
-"As",
-"Sb",
-0.2
-]
-]
-},
-{
-"formula": "Sr1.4Ca0.6Eu1Cu1.8Ag0.2Sn0.2Ru0.8O8",
-"parent": "Sr2Eu1Cu2Sn0.2Ru0.8O8",
-"swaps": [
-[
-"Cu",
-"Ag",
-0.1
-],
-[
-"Sr",
-"Ca",
-0.3
-]
-]
-},
-{
-"formula": "Gd1Fe0.9895As1Ru0.0105O0.89F0.11",
-"parent": "La1Fe0.985As1Ru0.015O0.89F0.11",
-"swaps": [
-[
-"Ru",
-"Fe",
+"O",
+"F",
 0.3
 ],
 [
-"La",
-"Gd",
-1.0
-]
-]
-},
-{
-"formula": "Y0.74Mg2.26Cu2.78S0.22O7",
-"parent": "Sr2.1Ca0.16Y0.74Cu2.78S0.22O7",
-"swaps": [
-[
-"Sr",
-"Ca",
-1.0
-],
-[
-"Ca",
-"Mg",
-1.0
-]
-]
-},
-{
-"formula": "Sr0.5Ca4.5As0.6P1.4O10",
-"parent": "Ca5(PO5)2",
-"swaps": [
-[
-"P",
-"As",
-0.3
-],
-[
-"Ca",
-"Sr",
-0.1
-]
-]
-},
-{
-"formula": "Ba2Sm0.7Ho0.3Ta0.8Cu2Sn0.2O8",
-"parent": "Sr2Sm1Ta0.8Cu2Sn0.2O8",
-"swaps": [
-[
-"Sr",
-"Ba",
-1.0
-],
-[
-"Sm",
+"Y",
 "Ho",
-0.3
-]
-]
-},
-{
-"formula": "Li1Fe3Se1.8S0.2O1.4F0.6",
-"parent": "LiFe3(SeO)2",
-"swaps": [
-[
-"Se",
-"S",
-0.1
-],
-[
-"O",
-"F",
-0.3
-]
-]
-},
-{
-"formula": "Ba0.2Sr1.8Eu1Fe1Cu2N1.502O6.008",
-"parent": "Sr2Eu1Fe1Cu2O7.51",
-"swaps": [
-[
-"Sr",
-"Ba",
-0.1
-],
-[
-"O",
-"N",
-0.2
-]
-]
-},
-{
-"formula": "K0.5Ba0.4Sr0.1Fe1.9As2Os0.01Ru0.09",
-"parent": "K0.5Ba0.5Fe1.9As2Ru0.1",
-"swaps": [
-[
-"Ba",
-"Sr",
-0.2
-],
-[
-"Ru",
-"Os",
 0.1
 ]
 ]
 },
 {
-"formula": "Ba1.3Sr0.7Ca0.5Pr0.35Sm0.15Cu2.6C0.4S1.4O5.6",
-"parent": "Ba1.3Sr0.7Ca0.5Pr0.5Cu2.6C0.4O7",
+"formula": "Ca0.76Ce0.216Nd0.024Fe1Sb0.2As1.8",
+"parent": "Ca0.76Ce0.24Fe1Sb0.2As1.8",
+"swaps": [
+[
+"Ce",
+"Nd",
+0.1
+]
+]
+},
+{
+"formula": "Ba2Tb0.1Y0.9Cu2Hg2S1.6O6.4",
+"parent": "Ba2YCu2(HgO4)2",
 "swaps": [
 [
 "O",
@@ -1369,52 +756,52 @@
 0.2
 ],
 [
-"Pr",
-"Sm",
-0.3
+"Y",
+"Tb",
+0.1
 ]
 ]
 },
 {
-"formula": "Yb0.2Sm0.8Zn0.05Fe0.95As1O0.56F0.44",
-"parent": "Sm1Zn0.05Fe0.95As1O0.8F0.2",
+"formula": "Ca0.84La0.144Yb0.016Fe1Sb0.398As1.592P0.01",
+"parent": "Ca0.84La0.16Fe1As1.99P0.01",
 "swaps": [
 [
-"Sm",
-"Yb",
-0.2
-],
-[
-"O",
-"F",
-0.3
-]
-]
-},
-{
-"formula": "Sr1.6La0.4Mn0.01Tl0.4Cu0.99Bi1.12Sb0.48O1",
-"parent": "Sr1.6La0.4Mn0.01Cu0.99Bi1.6Pb0.4O1",
-"swaps": [
-[
-"Bi",
+"As",
 "Sb",
-0.3
+0.2
 ],
 [
-"Pb",
-"Tl",
-1.0
+"La",
+"Yb",
+0.1
 ]
 ]
 },
 {
-"formula": "Cs0.3Rb0.7Yb1Fe4As4",
-"parent": "RbEu(FeAs)4",
+"formula": "Sr1.4Ca0.6Nd1Ti0.1Nb0.7Cu2.2O1",
+"parent": "Sr2Eu1Ti0.1Nb0.7Cu2.2O1",
 "swaps": [
 [
 "Eu",
-"Yb",
+"Nd",
 1.0
+],
+[
+"Sr",
+"Ca",
+0.3
+]
+]
+},
+{
+"formula": "Cs0.3Rb0.7Ca1Fe4Sb1.2As2.8",
+"parent": "RbCa(FeAs)4",
+"swaps": [
+[
+"As",
+"Sb",
+0.3
 ],
 [
 "Rb",
@@ -1424,141 +811,461 @@
 ]
 },
 {
-"formula": "Sr1.98La0.02Gd1Cu2Os0.3Ru0.7N2.4O5.6",
-"parent": "Sr1.98La0.02Gd1Cu2Ru1O8",
+"formula": "Sr2Ca0.5La0.5Cu2Hg0.7Au0.3O4.2F1.8",
+"parent": "Sr2Ca0.5La0.5Cu2Hg1O6",
 "swaps": [
 [
 "O",
-"N",
+"F",
 0.3
 ],
 [
-"Ru",
-"Os",
+"Hg",
+"Au",
 0.3
 ]
 ]
 },
 {
-"formula": "La0.7Tm0.3Fe1As1S0.14O0.56",
-"parent": "La1Fe1As1O0.7",
+"formula": "Na0.15La0.765Lu0.085Fe1As1O0.595F0.405",
+"parent": "Na0.15La0.85Fe1As1O0.85F0.15",
 "swaps": [
+[
+"O",
+"F",
+0.3
+],
 [
 "La",
-"Tm",
-0.3
-],
-[
-"O",
-"S",
-0.2
-]
-]
-},
-{
-"formula": "Sr1.6Ca0.4Zn0.2Cu0.8O2F2.33",
-"parent": "Sr2Cu1O2F2.33",
-"swaps": [
-[
-"Sr",
-"Ca",
-0.2
-],
-[
-"Cu",
-"Zn",
-0.2
-]
-]
-},
-{
-"formula": "Ca0.923Pr0.0154Nd0.0616Fe2Sb0.6As1.4",
-"parent": "Ca0.923Nd0.077Fe2As2",
-"swaps": [
-[
-"Nd",
-"Pr",
-0.2
-],
-[
-"As",
-"Sb",
-0.3
-]
-]
-},
-{
-"formula": "Ba1Sr1Eu0.1Y0.9Co0.3Cu2.7N1.8O4.2",
-"parent": "Ba1Sr1Y1Co0.3Cu2.7O6",
-"swaps": [
-[
-"O",
-"N",
-0.3
-],
-[
-"Y",
-"Eu",
+"Lu",
 0.1
 ]
 ]
 },
 {
-"formula": "Ca2Mg0.3Ti0.7Mn0.2Fe0.8As1O3",
-"parent": "Sr2Mg0.3Ti0.7Fe1As1O3",
+"formula": "Sr5.6Ca2.4Cu4Pb2C3O21",
+"parent": "Sr8Cu4Bi2(CO7)3",
 "swaps": [
 [
-"Fe",
-"Mn",
-0.2
+"Bi",
+"Pb",
+1.0
 ],
 [
 "Sr",
 "Ca",
-1.0
+0.3
 ]
 ]
 },
 {
-"formula": "Ba0.6Sr1.4Ca1Co0.04Cu1.96Bi1.8Pb0.2N2.4O5.6",
-"parent": "Sr2Ca1Co0.04Cu1.96Bi1.8Pb0.2O8",
+"formula": "K0.259Rb0.111Ba0.567Sr0.063Fe2As2",
+"parent": "K0.37Ba0.63Fe2As2",
 "swaps": [
 [
-"Sr",
 "Ba",
-0.3
+"Sr",
+0.1
 ],
+[
+"K",
+"Rb",
+0.3
+]
+]
+},
+{
+"formula": "Ba1Sr1Yb0.7Lu0.3Fe0.5Cu2.5N2.2296O5.2024",
+"parent": "Ba1Sr1Yb1Fe0.5Cu2.5O7.432",
+"swaps": [
 [
 "O",
 "N",
 0.3
+],
+[
+"Yb",
+"Lu",
+0.3
 ]
 ]
 },
 {
-"formula": "Ca8.45Sm1.55Fe10Sb3.6As14.4Au3",
-"parent": "Ca8.45Sm1.55Fe10As18Pt3",
+"formula": "Sm0.7Gd0.3Fe0.95As1Ru0.05O0.595F0.405",
+"parent": "Sm1Fe0.95As1Ru0.05O0.85F0.15",
 "swaps": [
 [
-"Pt",
-"Au",
+"O",
+"F",
+0.3
+],
+[
+"Sm",
+"Gd",
+0.3
+]
+]
+},
+{
+"formula": "Sr2La0.792Yb0.198Ce2.01Cu2.75Mo0.25O8.8F2.2",
+"parent": "Sr2La0.99Ce2.01Cu2.75Mo0.25O11",
+"swaps": [
+[
+"La",
+"Yb",
+0.2
+],
+[
+"O",
+"F",
+0.2
+]
+]
+},
+{
+"formula": "Nd1Fe0.99Ni0.01Sb0.1As0.9O0.88F0.12",
+"parent": "Sm1Fe0.99Ni0.01As1O0.88F0.12",
+"swaps": [
+[
+"Sm",
+"Nd",
 1.0
 ],
 [
 "As",
 "Sb",
+0.1
+]
+]
+},
+{
+"formula": "Ba1Tb0.1Sm0.9Mg1Cu3O7",
+"parent": "BaCaSmCu3O7",
+"swaps": [
+[
+"Sm",
+"Tb",
+0.1
+],
+[
+"Ca",
+"Mg",
+1.0
+]
+]
+},
+{
+"formula": "K0.4Ba0.6Tb0.002Pr0.008Bi0.99O2.1F0.9",
+"parent": "K0.4Ba0.6Pr0.01Bi0.99O3",
+"swaps": [
+[
+"O",
+"F",
+0.3
+],
+[
+"Pr",
+"Tb",
 0.2
 ]
 ]
 },
 {
-"formula": "Ba0.5Sr1.5Y1Cu2.24Ni0.56Ge0.2N1.4O5.6",
-"parent": "Ba0.5Sr1.5Y1Cu2.8Ge0.2O7",
+"formula": "Sr2Ce1.809Nd0.99Er0.201Cu2.75Mo0.25O8.8F2.2",
+"parent": "Sr2Ce2.01Nd0.99Cu2.75Mo0.25O11",
+"swaps": [
+[
+"O",
+"F",
+0.2
+],
+[
+"Ce",
+"Er",
+0.1
+]
+]
+},
+{
+"formula": "Sr0.6Tm0.4Fe1Ge0.1As0.9F1",
+"parent": "Sr0.6La0.4Fe1As1F1",
+"swaps": [
+[
+"La",
+"Tm",
+1.0
+],
+[
+"As",
+"Ge",
+0.1
+]
+]
+},
+{
+"formula": "Sr2Y1Cd0.469Cu2Hg0.201Bi0.23Pb0.1O4.9F2.1",
+"parent": "Sr2Y1Cd0.67Cu2Bi0.23Pb0.1O7",
+"swaps": [
+[
+"O",
+"F",
+0.3
+],
+[
+"Cd",
+"Hg",
+0.3
+]
+]
+},
+{
+"formula": "Ca2Mg0.3Ti0.7Fe1As0.7Se0.3O3",
+"parent": "Sr2Mg0.3Ti0.7Fe1As1O3",
+"swaps": [
+[
+"Sr",
+"Ca",
+1.0
+],
+[
+"As",
+"Se",
+0.3
+]
+]
+},
+{
+"formula": "Ba2Sm1Ta0.8Cu2Sn0.14Pb0.06O8",
+"parent": "Sr2Sm1Ta0.8Cu2Sn0.2O8",
+"swaps": [
+[
+"Sn",
+"Pb",
+0.3
+],
+[
+"Sr",
+"Ba",
+1.0
+]
+]
+},
+{
+"formula": "Nd0.4Gd3.6Fe2Te0.92As2N0.32O2.88F0.8",
+"parent": "Gd4Fe2Te0.92As2O3.2F0.8",
+"swaps": [
+[
+"Gd",
+"Nd",
+0.1
+],
+[
+"O",
+"N",
+0.1
+]
+]
+},
+{
+"formula": "Sr2.2Nd0.8Cu1.89Ag0.81Mo0.3O7",
+"parent": "Sr2.2Pr0.8Cu2.7Mo0.3O7",
+"swaps": [
+[
+"Cu",
+"Ag",
+0.3
+],
+[
+"Pr",
+"Nd",
+1.0
+]
+]
+},
+{
+"formula": "Cs0.3Rb0.7Ca0.8Mg0.2Fe4As4",
+"parent": "RbCa(FeAs)4",
+"swaps": [
+[
+"Rb",
+"Cs",
+0.3
+],
+[
+"Ca",
+"Mg",
+0.2
+]
+]
+},
+{
+"formula": "Ca2.5Eu0.5Cu1.8Ag0.2Pb2O1",
+"parent": "Ca2.5Eu0.5Cu2Bi2O1",
+"swaps": [
+[
+"Bi",
+"Pb",
+1.0
+],
+[
+"Cu",
+"Ag",
+0.1
+]
+]
+},
+{
+"formula": "Ca0.4Pr0.54Dy0.06Fe0.7Co0.3As1F1",
+"parent": "Ca0.4Pr0.6Fe1As1F1",
+"swaps": [
+[
+"Pr",
+"Dy",
+0.1
+],
+[
+"Fe",
+"Co",
+0.3
+]
+]
+},
+{
+"formula": "Ba1.208Sr0.792Cu1.1C0.9S0.98O3.92",
+"parent": "Ba1.12Sr0.88Cu1.1C0.9O4.9",
+"swaps": [
+[
+"O",
+"S",
+0.2
+],
+[
+"Sr",
+"Ba",
+0.1
+]
+]
+},
+{
+"formula": "Sr0.6La0.32Nd0.08Fe1As1Cl0.1F0.9",
+"parent": "Sr0.6La0.4Fe1As1F1",
+"swaps": [
+[
+"La",
+"Nd",
+0.2
+],
+[
+"F",
+"Cl",
+0.1
+]
+]
+},
+{
+"formula": "Ba1.3Sr0.7Ca0.5Pr0.4Lu0.1Cu2.6C0.4N2.1O4.9",
+"parent": "Ba1.3Sr0.7Ca0.5Pr0.5Cu2.6C0.4O7",
+"swaps": [
+[
+"Pr",
+"Lu",
+0.2
+],
+[
+"O",
+"N",
+0.3
+]
+]
+},
+{
+"formula": "Li0.8Fe1.2Te0.252H1Se0.588S0.16N0.1O0.9",
+"parent": "Li0.8Fe1.2H1Se0.84S0.16O1",
 "swaps": [
 [
 "O",
 "N",
+0.1
+],
+[
+"Se",
+"Te",
+0.3
+]
+]
+},
+{
+"formula": "Sr2Er1Ta0.05Cu2Rh0.95O1",
+"parent": "Sr2Gd1Ta0.05Cu2Ru0.95O1",
+"swaps": [
+[
+"Gd",
+"Er",
+1.0
+],
+[
+"Ru",
+"Rh",
+1.0
+]
+]
+},
+{
+"formula": "Sr2Yb1Co0.01Cu2Ru0.99N1.6O6.4",
+"parent": "Sr2Gd1Co0.01Cu2Ru0.99O8",
+"swaps": [
+[
+"Gd",
+"Yb",
+1.0
+],
+[
+"O",
+"N",
 0.2
+]
+]
+},
+{
+"formula": "Ba0.5Sr1.2Ca0.6Y0.7Cr0.2Cu1.96Ag0.84O7",
+"parent": "Ba0.5Sr1.5Ca0.3Y0.7Cr0.2Cu2.8O7",
+"swaps": [
+[
+"Cu",
+"Ag",
+0.3
+],
+[
+"Sr",
+"Ca",
+0.2
+]
+]
+},
+{
+"formula": "K0.3Ca1.7Cu1Br0.6Cl1.4O1.6F0.4",
+"parent": "K0.3Ca1.7Cu1Cl2O2",
+"swaps": [
+[
+"O",
+"F",
+0.2
+],
+[
+"Cl",
+"Br",
+0.3
+]
+]
+},
+{
+"formula": "Ca2.5Eu0.5Cu1.6Ni0.4Bi1.4Sb0.6O1",
+"parent": "Ca2.5Eu0.5Cu2Bi2O1",
+"swaps": [
+[
+"Bi",
+"Sb",
+0.3
 ],
 [
 "Cu",
@@ -1568,205 +1275,125 @@
 ]
 },
 {
-"formula": "Ba1.3Sr0.36Ca0.04Nd1.3S0.6828O6.1452",
-"parent": "Ba1.3Sr0.4Nd1.3O6.828",
+"formula": "Ba1.3Sr0.7Ca0.5Pr0.35Lu0.15Zn0.78Cu1.82C0.4O7",
+"parent": "Ba1.3Sr0.7Ca0.5Pr0.5Cu2.6C0.4O7",
 "swaps": [
 [
-"O",
-"S",
-0.1
+"Pr",
+"Lu",
+0.3
 ],
 [
-"Sr",
-"Ca",
-0.1
+"Cu",
+"Zn",
+0.3
 ]
 ]
 },
 {
-"formula": "Sr1.6Sm0.28Ho0.12Cu1Pb2O1",
+"formula": "Sr1.6Yb0.4Cu1Sb2O1",
 "parent": "Sr1.6Sm0.4Cu1Bi2O1",
 "swaps": [
 [
-"Bi",
-"Pb",
-1.0
-],
-[
 "Sm",
-"Ho",
-0.3
-]
-]
-},
-{
-"formula": "Ca0.9La0.1Fe1.3Sb0.54As1.26O0.2",
-"parent": "Ca0.9Pr0.1Fe1.3As1.8O0.2",
-"swaps": [
-[
-"Pr",
-"La",
+"Yb",
 1.0
 ],
-[
-"As",
-"Sb",
-0.3
-]
-]
-},
-{
-"formula": "Sr2.5Ca0.4Ce0.48Tm0.12Cu2.1Hg0.4O5.6F1.4",
-"parent": "Sr2.5Ca0.4Ce0.6Cu2.1Hg0.4O7",
-"swaps": [
-[
-"O",
-"F",
-0.2
-],
-[
-"Ce",
-"Tm",
-0.2
-]
-]
-},
-{
-"formula": "Pr0.4Gd3.6Fe2Te0.644As2Se0.276O3.2F0.8",
-"parent": "Gd4Fe2Te0.92As2O3.2F0.8",
-"swaps": [
-[
-"Gd",
-"Pr",
-0.1
-],
-[
-"Te",
-"Se",
-0.3
-]
-]
-},
-{
-"formula": "Sr2Ca1Co0.01Cu1.99Sb2I1O0.9F0.1",
-"parent": "Sr2Ca1Co0.01Cu1.99Bi2I1O1",
-"swaps": [
 [
 "Bi",
 "Sb",
 1.0
-],
-[
-"O",
-"F",
-0.1
 ]
 ]
 },
 {
-"formula": "Gd4Fe2Te0.828As2I0.092N0.64O2.56F0.8",
-"parent": "Gd4Fe2Te0.92As2O3.2F0.8",
+"formula": "Sr1.6Ca0.4Ho1Cd0.67Cu2Bi0.23Pb0.1O7",
+"parent": "Sr2Y1Cd0.67Cu2Bi0.23Pb0.1O7",
 "swaps": [
 [
-"O",
-"N",
+"Sr",
+"Ca",
 0.2
 ],
 [
-"Te",
-"I",
-0.1
+"Y",
+"Ho",
+1.0
 ]
 ]
 },
 {
-"formula": "Sr2Gd1Cu2Ru1O6.4F1.6",
-"parent": "Sr2Nd0.09Gd0.91Cu2Ru1O8",
+"formula": "Ba1Sr1Yb1Cu2Hg2O6.4F1.6",
+"parent": "BaSrYCu2(HgO4)2",
 "swaps": [
 [
 "O",
 "F",
 0.2
+],
+[
+"Y",
+"Yb",
+1.0
+]
+]
+},
+{
+"formula": "Sr1.25La0.525Ce0.225Cu1Bi0.5Au0.5O5",
+"parent": "Sr1.25La0.75Cu1Hg0.5Bi0.5O5",
+"swaps": [
+[
+"Hg",
+"Au",
+1.0
+],
+[
+"La",
+"Ce",
+0.3
+]
+]
+},
+{
+"formula": "Sr2Yb0.05Nd0.2Y0.75Fe1Cu2O4.2F1.8",
+"parent": "Sr2Nd0.25Y0.75Fe1Cu2O6",
+"swaps": [
+[
+"O",
+"F",
+0.3
 ],
 [
 "Nd",
-"Gd",
-1.0
-]
-]
-},
-{
-"formula": "Sr0.6La0.32Lu0.08Fe1As0.9Se0.1F1",
-"parent": "Sr0.6La0.4Fe1As1F1",
-"swaps": [
-[
-"As",
-"Se",
-0.1
-],
-[
-"La",
-"Lu",
+"Yb",
 0.2
 ]
 ]
 },
 {
-"formula": "Sr2Ca0.1Y0.9Cu2.6Ru0.4N1.8O4.2",
-"parent": "Sr2Ca0.1Y0.9Fe0.4Cu2.6O6",
+"formula": "Sr0.875Ca0.375La0.6Ho0.15Cu1Hg0.5Bi0.5O5",
+"parent": "Sr1.25La0.75Cu1Hg0.5Bi0.5O5",
 "swaps": [
 [
-"Fe",
-"Ru",
-1.0
+"La",
+"Ho",
+0.2
 ],
 [
-"O",
-"N",
+"Sr",
+"Ca",
 0.3
 ]
 ]
 },
 {
-"formula": "Sr2Ce0.7Pr0.13Y1.17V0.25Cu2.75O6.139F2.631",
-"parent": "Sr2Ce0.7Y1.3V0.25Cu2.75O8.77",
+"formula": "Ca1La0.7Dy0.3Cu1B0.5Pb0.5O1",
+"parent": "Sr1La1Cu1B0.5Pb0.5O1",
 "swaps": [
 [
-"Y",
-"Pr",
-0.1
-],
-[
-"O",
-"F",
+"La",
+"Dy",
 0.3
-]
-]
-},
-{
-"formula": "Ca2.5Pr0.15Eu0.35Cu2Pb2O1",
-"parent": "Ca2.5Eu0.5Cu2Bi2O1",
-"swaps": [
-[
-"Bi",
-"Pb",
-1.0
-],
-[
-"Eu",
-"Pr",
-0.3
-]
-]
-},
-{
-"formula": "Ca1.6La0.2Gd0.2Cu0.9Ag0.1Bi2O6",
-"parent": "Sr1.6La0.2Gd0.2Cu1Bi2O6",
-"swaps": [
-[
-"Cu",
-"Ag",
-0.1
 ],
 [
 "Sr",
@@ -1776,39 +1403,39 @@
 ]
 },
 {
-"formula": "Sr4Tl0.12Cr0.6Cu2Hg0.28B1O9",
-"parent": "Sr4Cr0.6Cu2Hg0.4C1O9",
+"formula": "Ba0.5Sr1.5Ca0.3Y0.7Cu1.96Ag0.84Mo0.2O7",
+"parent": "Ba0.5Sr1.5Ca0.3Y0.7Cr0.2Cu2.8O7",
 "swaps": [
 [
-"C",
-"B",
+"Cr",
+"Mo",
 1.0
+],
+[
+"Cu",
+"Ag",
+0.3
+]
+]
+},
+{
+"formula": "Sr1.25La0.675Ho0.075Cu1Hg0.35Bi0.5Au0.15O5",
+"parent": "Sr1.25La0.75Cu1Hg0.5Bi0.5O5",
+"swaps": [
+[
+"La",
+"Ho",
+0.1
 ],
 [
 "Hg",
-"Tl",
+"Au",
 0.3
 ]
 ]
 },
 {
-"formula": "Sr1.33Eu2.17Gd0.5Fe0.5Cu2.5O6.461F2.769",
-"parent": "Sr1.33Ce0.5Eu2.17Fe0.5Cu2.5O9.23",
-"swaps": [
-[
-"O",
-"F",
-0.3
-],
-[
-"Ce",
-"Gd",
-1.0
-]
-]
-},
-{
-"formula": "Ba0.5Ca2Nd0.05Y0.45Cd0.5Cu2Pb0.5O7",
+"formula": "Ba0.5Ca2Y0.45Lu0.05Cd0.5Cu2Pb0.5O7",
 "parent": "Ba0.5Sr1.5Ca0.5Y0.5Cd0.5Cu2Pb0.5O7",
 "swaps": [
 [
@@ -1818,8 +1445,72 @@
 ],
 [
 "Y",
-"Nd",
+"Lu",
 0.1
+]
+]
+},
+{
+"formula": "Sr2Ce2.01Nd0.693Gd0.297Cu2.75Mo0.25O8.8F2.2",
+"parent": "Sr2Ce2.01Nd0.99Cu2.75Mo0.25O11",
+"swaps": [
+[
+"Nd",
+"Gd",
+0.3
+],
+[
+"O",
+"F",
+0.2
+]
+]
+},
+{
+"formula": "Sr2Y1Cu2Sn0.03Mo0.7W0.3N2.4O5.6",
+"parent": "Sr2Y1Cu2Sn0.03Mo1O8",
+"swaps": [
+[
+"O",
+"N",
+0.3
+],
+[
+"Mo",
+"W",
+0.3
+]
+]
+},
+{
+"formula": "Ba1Ca1Y1Cu1.8Ag0.2Hg2O8",
+"parent": "BaSrYCu2(HgO4)2",
+"swaps": [
+[
+"Sr",
+"Ca",
+1.0
+],
+[
+"Cu",
+"Ag",
+0.1
+]
+]
+},
+{
+"formula": "Sr1.6Ca0.4Yb0.4Sm1.6Ti1Cu2O10",
+"parent": "Sr2Ce0.4Sm1.6Ti1Cu2O10",
+"swaps": [
+[
+"Ce",
+"Yb",
+1.0
+],
+[
+"Sr",
+"Ca",
+0.2
 ]
 ]
 },
@@ -1828,532 +1519,276 @@
 "parent": "Sr2Ca0.65Ce0.35Tl1Cu2O7",
 "swaps": [
 [
-"Ce",
-"Tm",
-1.0
-],
-[
 "O",
 "F",
 0.3
+],
+[
+"Ce",
+"Tm",
+1.0
 ]
 ]
 },
 {
-"formula": "Sr2La0.02Ce0.18Eu1.8Tl0.5Cu2Pb0.5O7.2F1.8",
-"parent": "Sr2Ce0.2Eu1.8Tl0.5Cu2Pb0.5O9",
+"formula": "Sr1.6La0.32Er0.08Mn0.01Cu0.99Pb2O1",
+"parent": "Sr1.6La0.4Mn0.01Cu0.99Bi1.6Pb0.4O1",
 "swaps": [
 [
-"Ce",
-"La",
-0.1
+"Bi",
+"Pb",
+1.0
 ],
 [
-"O",
-"F",
+"La",
+"Er",
 0.2
 ]
 ]
 },
 {
-"formula": "Sr2La0.15Ce0.35Nd1.5Ta1Cu2O7F3",
-"parent": "Sr2Ce0.5Nd1.5Ta1Cu2O10",
+"formula": "Sr1.6La0.4Mn0.01Cu0.99Sb1.6Pb0.4O0.7F0.3",
+"parent": "Sr1.6La0.4Mn0.01Cu0.99Bi1.6Pb0.4O1",
 "swaps": [
-[
-"Ce",
-"La",
-0.3
-],
 [
 "O",
 "F",
 0.3
-]
-]
-},
-{
-"formula": "Sr2Tb2In1.5Cu2Pb0.5O1",
-"parent": "Sr2Sm2Tl1.5Cu2Pb0.5O1",
-"swaps": [
-[
-"Tl",
-"In",
-1.0
 ],
-[
-"Sm",
-"Tb",
-1.0
-]
-]
-},
-{
-"formula": "Sr1.6Sm0.36Lu0.04Cu1Sb2O1",
-"parent": "Sr1.6Sm0.4Cu1Bi2O1",
-"swaps": [
 [
 "Bi",
 "Sb",
 1.0
-],
-[
-"Sm",
-"Lu",
-0.1
 ]
 ]
 },
 {
-"formula": "Sr2Sm0.4Eu0.5Er0.1Cu3Pb2O6.4F1.6",
-"parent": "Sr2Sm0.5Eu0.5Cu3Pb2O8",
+"formula": "Ba1.8La0.2Tl0.8In0.2Cu1N1.5O3.5",
+"parent": "Ba1.8La0.2Tl1Cu1O5",
 "swaps": [
 [
-"Sm",
-"Er",
+"Tl",
+"In",
 0.2
 ],
-[
-"O",
-"F",
-0.2
-]
-]
-},
-{
-"formula": "Sr2.5Ca0.4Yb0.6Cu2.1Hg0.4N2.1O4.9",
-"parent": "Sr2.5Ca0.4Ce0.6Cu2.1Hg0.4O7",
-"swaps": [
 [
 "O",
 "N",
 0.3
+]
+]
+},
+{
+"formula": "Sr2Sm2Tl1.05Cu1.4Ni0.6Hg0.45Pb0.5O1",
+"parent": "Sr2Sm2Tl1.5Cu2Pb0.5O1",
+"swaps": [
+[
+"Cu",
+"Ni",
+0.3
+],
+[
+"Tl",
+"Hg",
+0.3
+]
+]
+},
+{
+"formula": "Sr2Yb0.99Ce1.809Lu0.201Cu2.75Mo0.25O8.8F2.2",
+"parent": "Sr2Yb0.99Ce2.01Cu2.75Mo0.25O11",
+"swaps": [
+[
+"O",
+"F",
+0.2
 ],
 [
 "Ce",
-"Yb",
-1.0
-]
-]
-},
-{
-"formula": "Sr2Ce0.35Y1.65Tl0.08Cu2Bi1.2Pb0.72O7F3",
-"parent": "Sr2Ce0.35Y1.65Cu2Bi1.2Pb0.8O10",
-"swaps": [
-[
-"O",
-"F",
-0.3
-],
-[
-"Pb",
-"Tl",
-0.1
-]
-]
-},
-{
-"formula": "Sr2La0.891Ce2.01Eu0.099Cu2.75Mo0.25O7.7F3.3",
-"parent": "Sr2La0.99Ce2.01Cu2.75Mo0.25O11",
-"swaps": [
-[
-"La",
-"Eu",
-0.1
-],
-[
-"O",
-"F",
-0.3
-]
-]
-},
-{
-"formula": "K0.35Ca1.65Zn1Br1Cl1O2",
-"parent": "Na0.35Ca1.65Cu1Br1Cl1O2",
-"swaps": [
-[
-"Na",
-"K",
-1.0
-],
-[
-"Cu",
-"Zn",
-1.0
-]
-]
-},
-{
-"formula": "Sr2Ca1Tl0.06Co0.04Cu1.96Bi1.8Pb0.14N2.4O5.6",
-"parent": "Sr2Ca1Co0.04Cu1.96Bi1.8Pb0.2O8",
-"swaps": [
-[
-"O",
-"N",
-0.3
-],
-[
-"Pb",
-"Tl",
-0.3
-]
-]
-},
-{
-"formula": "Sr2Gd0.9Dy0.02Y0.08Cu2Ru1O6.4F1.6",
-"parent": "Sr2Gd0.9Y0.1Cu2Ru1O8",
-"swaps": [
-[
-"Y",
-"Dy",
-0.2
-],
-[
-"O",
-"F",
-0.2
-]
-]
-},
-{
-"formula": "Sr2Eu1Cu2Sn0.14Os0.8Pb0.06O8",
-"parent": "Sr2Eu1Cu2Sn0.2Ru0.8O8",
-"swaps": [
-[
-"Sn",
-"Pb",
-0.3
-],
-[
-"Ru",
-"Os",
-1.0
-]
-]
-},
-{
-"formula": "Sr1.98La0.014Gd1Lu0.006Cu2Ru1N1.6O6.4",
-"parent": "Sr1.98La0.02Gd1Cu2Ru1O8",
-"swaps": [
-[
-"O",
-"N",
-0.2
-],
-[
-"La",
 "Lu",
-0.3
+0.1
 ]
 ]
 },
 {
-"formula": "Sr1.6Ca0.4Yb0.165Ce0.35Eu1.485Cu2Bi1.2Pb0.8O1",
+"formula": "Sr1.75Ce0.4Nd0.35Eu1.5Cu2.5Pb0.5N1.8O7.2",
+"parent": "Sr1.75Ce0.5Nd0.25Eu1.5Cu2.5Pb0.5O9",
+"swaps": [
+[
+"Ce",
+"Nd",
+0.2
+],
+[
+"O",
+"N",
+0.2
+]
+]
+},
+{
+"formula": "Ba2Ce0.35Eu1.485Y0.165Cu2Bi1.2Pb0.8O1",
 "parent": "Sr2Ce0.35Eu1.65Cu2Bi1.2Pb0.8O1",
 "swaps": [
 [
 "Sr",
-"Ca",
-0.2
+"Ba",
+1.0
 ],
 [
 "Eu",
-"Yb",
+"Y",
 0.1
 ]
 ]
 },
 {
-"formula": "Ba1Sr1Y1Tl0.4Cu2Hg1.6N1.6O6.4",
-"parent": "BaSrYCu2(HgO4)2",
-"swaps": [
-[
-"Hg",
-"Tl",
-0.2
-],
-[
-"O",
-"N",
-0.2
-]
-]
-},
-{
-"formula": "Sr2Ce0.7Y1.04Er0.26Ti0.25Cu2.75N2.613O6.097",
-"parent": "Sr2Ce0.7Y1.3Ti0.25Cu2.75O8.71",
-"swaps": [
-[
-"O",
-"N",
-0.3
-],
-[
-"Y",
-"Er",
-0.2
-]
-]
-},
-{
-"formula": "Ba2Ca0.1Yb0.1Y0.8Cu4N1.6O6.4",
-"parent": "Ba2Ca0.1Ce0.1Y0.8Cu4O8",
-"swaps": [
-[
-"Ce",
-"Yb",
-1.0
-],
-[
-"O",
-"N",
-0.2
-]
-]
-},
-{
-"formula": "Sr8Cu4Bi2B0.3C2.7O16.8F4.2",
-"parent": "Sr8Cu4Bi2(CO7)3",
-"swaps": [
-[
-"O",
-"F",
-0.2
-],
-[
-"C",
-"B",
-0.1
-]
-]
-},
-{
-"formula": "Sr2Pr0.05Eu1.45Y0.5Ta1Cu2O10",
-"parent": "Sr2Ce0.5Pr0.05Eu1.45Nb1Cu2O10",
-"swaps": [
-[
-"Ce",
-"Y",
-1.0
-],
-[
-"Nb",
-"Ta",
-1.0
-]
-]
-},
-{
-"formula": "Ba2Ca0.2Dy0.64Er0.16Zn0.3Cu2.7N1.356O5.424",
-"parent": "Ba2Ca0.2Dy0.8Zn0.3Cu2.7O6.78",
-"swaps": [
-[
-"Dy",
-"Er",
-0.2
-],
-[
-"O",
-"N",
-0.2
-]
-]
-},
-{
-"formula": "Sr1.4Ca0.6Nd1Nb0.9Cu2.1O7.9",
-"parent": "Sr2Y1Nb0.9Cu2.1O7.9",
+"formula": "Ca2Tb0.1Ho0.9Cu0.1Ru0.9O6",
+"parent": "Sr2Ho1Cu0.1Ru0.9O6",
 "swaps": [
 [
 "Sr",
 "Ca",
-0.3
-],
-[
-"Y",
-"Nd",
 1.0
-]
-]
-},
-{
-"formula": "Sr2Ca0.5Yb0.15Nd0.35Cu2.5Pb0.5O5.6F1.4",
-"parent": "Sr2Ca0.5Nd0.5Cu2.5Pb0.5O7",
-"swaps": [
-[
-"Nd",
-"Yb",
-0.3
 ],
 [
-"O",
-"F",
-0.2
-]
-]
-},
-{
-"formula": "Sr2Tb0.06Ce0.54Sm1.4Cu2Ru1O7F3",
-"parent": "Sr2Ce0.6Sm1.4Cu2Ru1O10",
-"swaps": [
-[
-"O",
-"F",
-0.3
-],
-[
-"Ce",
+"Ho",
 "Tb",
 0.1
 ]
 ]
 },
 {
-"formula": "Sr1.8Ce0.42Eu1.6Tm0.18Cu3S2.58O6.02",
-"parent": "Sr1.8Ce0.6Eu1.6Cu3O8.6",
+"formula": "Sr2Ce0.7Nd0.39Y0.91Co0.25Cu2.75O5.901F2.529",
+"parent": "Sr2Ce0.7Y1.3Co0.25Cu2.75O8.43",
 "swaps": [
+[
+"Y",
+"Nd",
+0.3
+],
+[
+"O",
+"F",
+0.3
+]
+]
+},
+{
+"formula": "Sr2Lu1Ta0.8Cu2Sn0.2N1.6O6.4",
+"parent": "Sr2Sm1Ta0.8Cu2Sn0.2O8",
+"swaps": [
+[
+"Sm",
+"Lu",
+1.0
+],
+[
+"O",
+"N",
+0.2
+]
+]
+},
+{
+"formula": "Ba0.4Sr1.6Gd1Co0.01Cu2Ru0.99S2.4O5.6",
+"parent": "Sr2Gd1Co0.01Cu2Ru0.99O8",
+"swaps": [
+[
+"Sr",
+"Ba",
+0.2
+],
 [
 "O",
 "S",
 0.3
-],
-[
-"Ce",
-"Tm",
-0.3
 ]
 ]
 },
 {
-"formula": "Sr2Pr1Cd0.67Cu2Bi0.23Pb0.1N1.4O5.6",
-"parent": "Sr2Y1Cd0.67Cu2Bi0.23Pb0.1O7",
+"formula": "Sr1.4Ca0.6Eu0.8Dy0.2Ta0.8Cu2Sn0.2O8",
+"parent": "Sr2Eu1Ta0.8Cu2Sn0.2O8",
 "swaps": [
 [
-"Y",
-"Pr",
-1.0
-],
-[
-"O",
-"N",
-0.2
-]
-]
-},
-{
-"formula": "Sr2Eu1Nb0.9Cu2.1O6.32F1.58",
-"parent": "Sr2Y1Nb0.9Cu2.1O7.9",
-"swaps": [
-[
-"O",
-"F",
-0.2
-],
-[
-"Y",
 "Eu",
-1.0
-]
-]
-},
-{
-"formula": "Sm1Fe1Si0.15As0.5P0.35O0.7F0.3",
-"parent": "Sm1Fe1As0.5P0.5O1",
-"swaps": [
-[
-"O",
-"F",
-0.3
-],
-[
-"P",
-"Si",
-0.3
-]
-]
-},
-{
-"formula": "Ba0.4Sr1.6Gd0.9Lu0.1Cu2Ru1N1.6O6.4",
-"parent": "Ba0.4Sr1.6Gd1Cu2Ru1O8",
-"swaps": [
-[
-"O",
-"N",
+"Dy",
 0.2
 ],
 [
-"Gd",
-"Lu",
+"Sr",
+"Ca",
+0.3
+]
+]
+},
+{
+"formula": "Sr1.6Nd0.04Sm0.36Cu1Pb2O1",
+"parent": "Sr1.6Sm0.4Cu1Bi2O1",
+"swaps": [
+[
+"Bi",
+"Pb",
+1.0
+],
+[
+"Sm",
+"Nd",
 0.1
 ]
 ]
 },
 {
-"formula": "Ba0.6Sr1.4Ce0.5Pr0.5Nd1Nb1Cu2O7F3",
-"parent": "Sr2Ce0.5Pr0.5Nd1Nb1Cu2O10",
-"swaps": [
-[
-"O",
-"F",
-0.3
-],
-[
-"Sr",
-"Ba",
-0.3
-]
-]
-},
-{
-"formula": "Sr2Ca0.4Dy0.6Ga0.8Cu2.2O4.9F2.1",
-"parent": "Sr2Ca0.4Y0.6Ga0.8Cu2.2O7",
-"swaps": [
-[
-"O",
-"F",
-0.3
-],
-[
-"Y",
-"Dy",
-1.0
-]
-]
-},
-{
-"formula": "Sr2Ce1Cd0.67Cu2Bi0.23Pb0.1N1.4O5.6",
-"parent": "Sr2Y1Cd0.67Cu2Bi0.23Pb0.1O7",
+"formula": "Sr2Gd1Fe1Cu2N2.253O5.257",
+"parent": "Sr2Eu1Fe1Cu2O7.51",
 "swaps": [
 [
 "O",
 "N",
-0.2
+0.3
 ],
 [
-"Y",
-"Ce",
+"Eu",
+"Gd",
 1.0
 ]
 ]
 },
 {
-"formula": "Sr2Ce0.5Eu1.2Y0.3Nb1Cu2O7F3",
-"parent": "Sr2Ce0.5Eu1.5Nb1Cu2O10",
+"formula": "Sr2Tb0.45Ce0.5Nd1.05Nb1Cu2O7F3",
+"parent": "Sr2Ce0.5Nd1.5Nb1Cu2O10",
 "swaps": [
-[
-"Eu",
-"Y",
-0.2
-],
 [
 "O",
 "F",
+0.3
+],
+[
+"Nd",
+"Tb",
 0.3
 ]
 ]
 },
 {
-"formula": "Ba1Ca1Ce0.1Y0.9Cu2Hg2O8",
-"parent": "BaSrYCu2(HgO4)2",
+"formula": "Ca0.9Pr0.09Nd0.01Fe1.3Sb1.8O0.2",
+"parent": "Ca0.9Pr0.1Fe1.3As1.8O0.2",
+"swaps": [
+[
+"Pr",
+"Nd",
+0.1
+],
+[
+"As",
+"Sb",
+1.0
+]
+]
+},
+{
+"formula": "Ca2.65Sm0.35V0.4Cu2Sn0.18Pb0.42O1",
+"parent": "Sr2Ca0.65Sm0.35V0.4Cu2Pb0.6O1",
 "swaps": [
 [
 "Sr",
@@ -2361,9 +1796,25 @@
 1.0
 ],
 [
-"Y",
-"Ce",
+"Pb",
+"Sn",
+0.3
+]
+]
+},
+{
+"formula": "Sr2Sm1.8Dy0.2In1.5Cu2Pb0.5O1",
+"parent": "Sr2Sm2Tl1.5Cu2Pb0.5O1",
+"swaps": [
+[
+"Sm",
+"Dy",
 0.1
+],
+[
+"Tl",
+"In",
+1.0
 ]
 ]
 },
@@ -2372,120 +1823,88 @@
 "parent": "Sr2Eu1Ti0.1Nb0.7Cu2.2O1",
 "swaps": [
 [
-"Eu",
-"Dy",
+"Sr",
+"Ca",
 1.0
 ],
 [
-"Sr",
-"Ca",
+"Eu",
+"Dy",
 1.0
 ]
 ]
 },
 {
-"formula": "Sr2Ce0.5Nd1.5Nb0.9Cu2Mo0.1O8F2",
-"parent": "Sr2Ce0.5Nd1.5Nb1Cu2O10",
+"formula": "Sr2Eu1Mn1Zn0.6Cu1.4O7.51",
+"parent": "Sr2Eu1Fe1Cu2O7.51",
+"swaps": [
+[
+"Cu",
+"Zn",
+0.3
+],
+[
+"Fe",
+"Mn",
+1.0
+]
+]
+},
+{
+"formula": "Sr2Yb0.792Ce2.01Nd0.198Cu2.75Mo0.25O7.7F3.3",
+"parent": "Sr2Yb0.99Ce2.01Cu2.75Mo0.25O11",
+"swaps": [
+[
+"Yb",
+"Nd",
+0.2
+],
+[
+"O",
+"F",
+0.3
+]
+]
+},
+{
+"formula": "Sr2Yb1.4Ce0.6Cu2Ru1O7F3",
+"parent": "Sr2Ce0.6Sm1.4Cu2Ru1O10",
 "swaps": [
 [
 "O",
 "F",
-0.2
+0.3
 ],
 [
-"Nb",
-"Mo",
-0.1
+"Sm",
+"Yb",
+1.0
 ]
 ]
 },
 {
-"formula": "Sr2Ce0.5336Sm0.333Lu0.1334Cu2Hg1N1.2O4.8",
-"parent": "Sr2Ce0.667Sm0.333Cu2Hg1O6",
-"swaps": [
-[
-"O",
-"N",
-0.2
-],
-[
-"Ce",
-"Lu",
-0.2
-]
-]
-},
-{
-"formula": "Ba1Ca1La0.8Tm0.2Fe0.03Cu2.97S2.1O4.9",
-"parent": "Ba1Ca1La1Fe0.03Cu2.97O7",
+"formula": "Sr0.2Tm1.8Cr0.01Cu0.99S0.8O3.2",
+"parent": "Sr0.2La1.8Cr0.01Cu0.99O4",
 "swaps": [
 [
 "La",
 "Tm",
-0.2
+1.0
 ],
 [
 "O",
 "S",
-0.3
-]
-]
-},
-{
-"formula": "Sr1.5Ce0.595Sm0.255Y1.15Cu2Bi0.5O6.4F1.6",
-"parent": "Sr1.5Ce0.85Y1.15Cu2Bi0.5O8",
-"swaps": [
-[
-"Ce",
-"Sm",
-0.3
-],
-[
-"O",
-"F",
 0.2
 ]
 ]
 },
 {
-"formula": "Sr2Lu1Cu2Sn0.03Mo1N1.6O6.4",
-"parent": "Sr2Y1Cu2Sn0.03Mo1O8",
-"swaps": [
-[
-"O",
-"N",
-0.2
-],
-[
-"Y",
-"Lu",
-1.0
-]
-]
-},
-{
-"formula": "Sr2Sm1.6Eu0.4Ti1Cu2O8F2",
+"formula": "Sr2Ce0.28Sm1.6Gd0.12Ti1Cu2O7F3",
 "parent": "Sr2Ce0.4Sm1.6Ti1Cu2O10",
 "swaps": [
 [
 "Ce",
-"Eu",
-1.0
-],
-[
-"O",
-"F",
-0.2
-]
-]
-},
-{
-"formula": "Sr2Gd1Cu2Os0.285Ru0.665Rh0.05O5.6F2.4",
-"parent": "Sr2Gd1Cu2Ru0.95Rh0.05O8",
-"swaps": [
-[
-"Ru",
-"Os",
+"Gd",
 0.3
 ],
 [
@@ -2496,29 +1915,125 @@
 ]
 },
 {
-"formula": "Sr1.6Ca0.4Ce0.5Eu1.5Nb1Cu1.4Ag0.6O10",
-"parent": "Sr2Ce0.5Eu1.5Nb1Cu2O10",
+"formula": "Ba2La0.27Pr0.1Y0.63Cu3N2.1O4.9",
+"parent": "Ba2La0.3375Pr0.1Y0.5625Cu3O7",
 "swaps": [
 [
-"Sr",
-"Ca",
-0.2
+"O",
+"N",
+0.3
 ],
+[
+"La",
+"Y",
+0.2
+]
+]
+},
+{
+"formula": "Sr0.8Yb1.2Cu1.35Ni0.15Pb0.5O5.01",
+"parent": "Sr0.8La1.2Cu1.5Pb0.5O5.01",
+"swaps": [
 [
 "Cu",
-"Ag",
-0.3
-]
-]
-},
-{
-"formula": "Ba1.8La0.14Yb0.06Tl1Cu1N1.5O3.5",
-"parent": "Ba1.8La0.2Tl1Cu1O5",
-"swaps": [
+"Ni",
+0.1
+],
 [
 "La",
 "Yb",
+1.0
+]
+]
+},
+{
+"formula": "Sr1.98La0.02Gd0.8Dy0.2Cu2Rh1O8",
+"parent": "Sr1.98La0.02Gd1Cu2Ru1O8",
+"swaps": [
+[
+"Ru",
+"Rh",
+1.0
+],
+[
+"Gd",
+"Dy",
+0.2
+]
+]
+},
+{
+"formula": "Na0.8Cr0.004Fe1.996As0.6Se1.4",
+"parent": "K0.8Cr0.004Fe1.996Se2",
+"swaps": [
+[
+"Se",
+"As",
 0.3
+],
+[
+"K",
+"Na",
+1.0
+]
+]
+},
+{
+"formula": "Sr2Ce0.91Nd0.09Cu2Ru1O5.6F2.4",
+"parent": "Sr2Nd0.09Gd0.91Cu2Ru1O8",
+"swaps": [
+[
+"O",
+"F",
+0.3
+],
+[
+"Gd",
+"Ce",
+1.0
+]
+]
+},
+{
+"formula": "Sr2Pr0.2Eu0.8Fe1Cu2O6.008F1.502",
+"parent": "Sr2Eu1Fe1Cu2O7.51",
+"swaps": [
+[
+"O",
+"F",
+0.2
+],
+[
+"Eu",
+"Pr",
+0.2
+]
+]
+},
+{
+"formula": "Ba2La0.99Ce2.01Cu2.75Mo0.25S3.3O7.7",
+"parent": "Sr2La0.99Ce2.01Cu2.75Mo0.25O11",
+"swaps": [
+[
+"O",
+"S",
+0.3
+],
+[
+"Sr",
+"Ba",
+1.0
+]
+]
+},
+{
+"formula": "Ba2La0.18Y0.72Ho0.1Cu3N2.1O4.9",
+"parent": "Ba2Y0.9Ho0.1Cu3O7",
+"swaps": [
+[
+"Y",
+"La",
+0.2
 ],
 [
 "O",
@@ -2528,8 +2043,8 @@
 ]
 },
 {
-"formula": "Sr2Ce0.36Ho1.64Zn0.2Cu1.8Bi2O7.154F3.066",
-"parent": "Sr2Ce0.36Ho1.64Cu2Bi2O10.22",
+"formula": "Ca1.75Eu0.5Mg0.75Zn0.2Cu1.8Bi2O1",
+"parent": "Ca2.5Eu0.5Cu2Bi2O1",
 "swaps": [
 [
 "Cu",
@@ -2537,25 +2052,9 @@
 0.1
 ],
 [
-"O",
-"F",
+"Ca",
+"Mg",
 0.3
-]
-]
-},
-{
-"formula": "Sr2Eu1Cu2Sn0.2Os0.08Ru0.72O6.4F1.6",
-"parent": "Sr2Eu1Cu2Sn0.2Ru0.8O8",
-"swaps": [
-[
-"Ru",
-"Os",
-0.1
-],
-[
-"O",
-"F",
-0.2
 ]
 ]
 }
