@@ -907,6 +907,12 @@
   "method": 5,
   "status": "no host structure in Materials Project"
  },
+ "Ba0.2Nd0.56Ho0.24Fe1As1O0.48F0.52": {
+  "by": "shard 4",
+  "checked": "2026-12-24",
+  "method": 5,
+  "status": "no host structure in Materials Project"
+ },
  "Ba0.2Nd0.56Lu0.24Fe1As1N0.12O0.48F0.4": {
   "by": "shard 4",
   "checked": "2026-11-09",
@@ -7097,6 +7103,18 @@
   "method": 5,
   "status": "likely unstable"
  },
+ "Ba0.5Sr1.5Nd0.3Y0.7Cu2.8Ge0.2N2.1O4.9": {
+  "by": "shard 1",
+  "cell_atoms": 50,
+  "checked": "2026-12-24",
+  "computed_as": "Ba2Sr6NdY3Cu11Ge(N4O9)2",
+  "e_above_hull_eV": 0.424,
+  "host": "mp-1228545",
+  "host_e_above_hull_eV": 0.029,
+  "match": 0.033,
+  "method": 5,
+  "status": "likely unstable"
+ },
  "Ba0.5Sr1.5Pr0.1Y0.9Cu2.8Ge0.2N2.1O4.9": {
   "by": "shard 1",
   "cell_atoms": 100,
@@ -8601,6 +8619,18 @@
   "omitted": [
    "Yb"
   ],
+  "status": "likely unstable"
+ },
+ "Ba0.5Sr1La0.5Cu1.4Ag0.6Pb1O4.2F1.8": {
+  "by": "shard 1",
+  "cell_atoms": 84,
+  "checked": "2026-12-24",
+  "computed_as": "Ba4Sr8La4Cu13Ag5Pb8O29F13",
+  "e_above_hull_eV": 0.223,
+  "host": "mp-1227647",
+  "host_e_above_hull_eV": 0.015,
+  "match": 0.059,
+  "method": 5,
   "status": "likely unstable"
  },
  "Ba0.5Sr1La0.5Cu1.4Ag0.6Pb1O4.8F1.2": {
@@ -10710,6 +10740,21 @@
   ],
   "status": "likely unstable"
  },
+ "Ba0.6Sr1.4Gd1Cu2Ir0.02Ru0.98N1.6O6.4": {
+  "by": "shard 2",
+  "cell_atoms": 28,
+  "checked": "2026-12-24",
+  "computed_as": "BaSr3Gd2Cu4Ru2N3O13",
+  "e_above_hull_eV": 0.205,
+  "host": "mp-1194240",
+  "host_e_above_hull_eV": 0.007,
+  "match": 0.04,
+  "method": 5,
+  "omitted": [
+   "Ir"
+  ],
+  "status": "likely unstable"
+ },
  "Ba0.6Sr1.4La0.5Nd1.5Ta1Cu2O10": {
   "by": "shard 5",
   "cell_atoms": 56,
@@ -12624,6 +12669,18 @@
   "checked": "2026-12-22",
   "method": 5,
   "status": "closest host too different (BaNd2O4)"
+ },
+ "Ba1.3Sr0.49Ca0.21Y1Al0.2Cu2.8N2.133O4.977": {
+  "by": "shard 1",
+  "cell_atoms": 75,
+  "checked": "2026-12-24",
+  "computed_as": "Ba8Sr3CaY6AlCu17(N4O9)3",
+  "e_above_hull_eV": 0.406,
+  "host": "mp-1228545",
+  "host_e_above_hull_eV": 0.029,
+  "match": 0.026,
+  "method": 5,
+  "status": "likely unstable"
  },
  "Ba1.3Sr0.49Ca0.71Pr0.5Cu2.6C0.4O4.9F2.1": {
   "by": "shard 5",
@@ -14984,6 +15041,18 @@
   "method": 5,
   "status": "likely unstable"
  },
+ "Ba1.6Sr6.4Cu4Bi2C3O14.7F6.3": {
+  "by": "shard 1",
+  "cell_atoms": 60,
+  "checked": "2026-12-24",
+  "computed_as": "BaSr11Cu7Bi5C4O23F9",
+  "e_above_hull_eV": 0.628,
+  "host": "mp-1520951",
+  "host_e_above_hull_eV": 0.053,
+  "match": 0.145,
+  "method": 5,
+  "status": "likely unstable"
+ },
  "Ba1.6Sr6.4Cu4Bi2C3O16.8F4.2": {
   "by": "shard 0",
   "cell_atoms": 60,
@@ -16691,6 +16760,30 @@
   "checked": "2026-12-22",
   "computed_as": "Ba11LaTl5InCu6(N3O7)3",
   "e_above_hull_eV": 0.484,
+  "host": "mp-20942",
+  "host_e_above_hull_eV": 0.026,
+  "match": 0.033,
+  "method": 5,
+  "status": "likely unstable"
+ },
+ "Ba1.8La0.2Tl0.8In0.2Cu1O4F1": {
+  "by": "shard 5",
+  "cell_atoms": 54,
+  "checked": "2026-12-24",
+  "computed_as": "Ba11LaTl5InCu6(O4F)6",
+  "e_above_hull_eV": 0.076,
+  "host": "mp-20942",
+  "host_e_above_hull_eV": 0.026,
+  "match": 0.033,
+  "method": 5,
+  "status": "plausible"
+ },
+ "Ba1.8La0.2Tl0.8In0.2Cu1S1.5O3.5": {
+  "by": "shard 2",
+  "cell_atoms": 54,
+  "checked": "2026-12-24",
+  "computed_as": "Ba11LaTl5InCu6(S3O7)3",
+  "e_above_hull_eV": 0.348,
   "host": "mp-20942",
   "host_e_above_hull_eV": 0.026,
   "match": 0.033,
@@ -18593,6 +18686,18 @@
   "method": 5,
   "status": "likely unstable"
  },
+ "Ba1.9La0.1Er1S0.686O6.174": {
+  "by": "shard 2",
+  "cell_atoms": 78,
+  "checked": "2026-12-24",
+  "computed_as": "Ba23LaEr12(S2O19)2",
+  "e_above_hull_eV": 0.101,
+  "host": "mp-779544",
+  "host_e_above_hull_eV": 0.084,
+  "match": 0.011,
+  "method": 5,
+  "status": "plausible"
+ },
  "Ba1.9La0.1Gd1S0.686O6.174": {
   "by": "shard 2",
   "cell_atoms": 78,
@@ -19765,6 +19870,18 @@
   "method": 5,
   "status": "likely unstable"
  },
+ "Ba1Ca1Ho1Cu3S2.1O4.9": {
+  "by": "shard 5",
+  "cell_atoms": 12,
+  "checked": "2026-12-24",
+  "computed_as": "BaCaHoCu3(SO2)2",
+  "e_above_hull_eV": 0.286,
+  "host": "mp-1227431",
+  "host_e_above_hull_eV": 0.021,
+  "match": 0.0,
+  "method": 5,
+  "status": "likely unstable"
+ },
  "Ba1Ca1Ho1Fe0.03Cu2.97O4.9F2.1": {
   "by": "shard 0",
   "cell_atoms": 25,
@@ -19916,6 +20033,21 @@
   "checked": "2026-11-19",
   "computed_as": "Ba6Ca6La5EuCu18(O9F4)3",
   "e_above_hull_eV": 0.194,
+  "host": "mp-1228590",
+  "host_e_above_hull_eV": 0.026,
+  "match": 0.021,
+  "method": 5,
+  "omitted": [
+   "Fe"
+  ],
+  "status": "likely unstable"
+ },
+ "Ba1Ca1La0.8Tm0.2Fe0.03Cu2.97N2.1O4.9": {
+  "by": "shard 5",
+  "cell_atoms": 75,
+  "checked": "2026-12-24",
+  "computed_as": "Ba6Ca6La5TmCu18(N4O9)3",
+  "e_above_hull_eV": 0.432,
   "host": "mp-1228590",
   "host_e_above_hull_eV": 0.026,
   "match": 0.021,
@@ -21261,6 +21393,17 @@
   "method": 5,
   "status": "likely unstable"
  },
+ "Ba1Ca1Y1Co0.3Cu2.7O4.2F1.8": {
+  "cell_atoms": 50,
+  "checked": "2026-12-24",
+  "computed_as": "Ba4Ca4Y4CoCu11(O9F4)2",
+  "e_above_hull_eV": 0.22,
+  "host": "mp-1228545",
+  "host_e_above_hull_eV": 0.029,
+  "match": 0.017,
+  "method": 5,
+  "status": "likely unstable"
+ },
  "Ba1Ca1Y1Co0.3Cu2.7O4.8F1.2": {
   "cell_atoms": 50,
   "checked": "2026-12-05",
@@ -21739,9 +21882,27 @@
   "method": 5,
   "status": "closest host too different (BaSrY(CuO2)4)"
  },
+ "Ba1Sr0.7Ca0.3Y1Cu2Hg2O6.4F1.6": {
+  "by": "shard 1",
+  "checked": "2026-12-24",
+  "method": 5,
+  "status": "closest host too different (BaSrY(CuO2)4)"
+ },
  "Ba1Sr0.7Ca0.3Yb1Fe0.5Cu2.5N1.4864O5.9456": {
   "by": "shard 4",
   "checked": "2026-11-30",
+  "method": 5,
+  "status": "closest host too different (BaSr(CuO2)2)"
+ },
+ "Ba1Sr0.7Ca0.3Yb1Fe0.5Cu2.5O5.9456F1.4864": {
+  "by": "shard 1",
+  "checked": "2026-12-24",
+  "method": 5,
+  "status": "closest host too different (BaSr(CuO2)2)"
+ },
+ "Ba1Sr0.7Ca0.3Yb1Fe0.5Cu2.5S1.4864O5.9456": {
+  "by": "shard 5",
+  "checked": "2026-12-24",
   "method": 5,
   "status": "closest host too different (BaSr(CuO2)2)"
  },
@@ -21834,6 +21995,12 @@
   "match": 0.022,
   "method": 5,
   "status": "likely unstable"
+ },
+ "Ba1Sr1Ce0.3Y0.7Cu2Au2O8": {
+  "by": "shard 5",
+  "checked": "2026-12-24",
+  "method": 5,
+  "status": "closest host too different (BaCu2(HgO2)2)"
  },
  "Ba1Sr1Dy0.1Y0.9Co0.3Ag2.7O6": {
   "by": "shard 1",
@@ -23264,6 +23431,18 @@
   "method": 5,
   "status": "missing elemental reference"
  },
+ "Ba1Tb0.2Sm0.8Mg1Cu3O7": {
+  "by": "shard 3",
+  "cell_atoms": 72,
+  "checked": "2026-12-24",
+  "computed_as": "Ba6TbSm5Mg6(CuO2)18",
+  "e_above_hull_eV": 0.134,
+  "host": "mp-1227431",
+  "host_e_above_hull_eV": 0.021,
+  "match": 0.011,
+  "method": 5,
+  "status": "likely unstable"
+ },
  "Ba1Tb0.3Sm0.7Mg1Cu3O7": {
   "by": "shard 2",
   "cell_atoms": 75,
@@ -24627,6 +24806,17 @@
   "host": "mp-1218546",
   "host_e_above_hull_eV": 0.003,
   "match": 0.056,
+  "method": 5,
+  "status": "plausible"
+ },
+ "Ba2Ca0.5Gd0.5Tl0.13In0.52Cu2Bi0.35O1": {
+  "cell_atoms": 78,
+  "checked": "2026-12-24",
+  "computed_as": "Ba12Ca3Gd3TlIn3Cu12(BiO21)2",
+  "e_above_hull_eV": 0.05,
+  "host": "mp-1218546",
+  "host_e_above_hull_eV": 0.003,
+  "match": 0.012,
   "method": 5,
   "status": "plausible"
  },
@@ -31228,6 +31418,21 @@
   "method": 5,
   "status": "likely unstable"
  },
+ "Ba2Ce0.07Pr0.03Y0.9Cu4N1.6O6.4": {
+  "by": "shard 2",
+  "cell_atoms": 135,
+  "checked": "2026-12-24",
+  "computed_as": "Ba18CeY8Cu36(N7O29)2",
+  "e_above_hull_eV": 0.257,
+  "host": "mp-6790",
+  "host_e_above_hull_eV": 0.005,
+  "match": 0.012,
+  "method": 5,
+  "omitted": [
+   "Pr"
+  ],
+  "status": "likely unstable"
+ },
  "Ba2Ce0.07Sm0.03Y0.9Cu4N2.4O5.6": {
   "by": "shard 4",
   "cell_atoms": 135,
@@ -31480,6 +31685,18 @@
   "checked": "2026-11-07",
   "computed_as": "Ba16CeHo7Cu32N19O45",
   "e_above_hull_eV": 0.393,
+  "host": "mp-6691",
+  "host_e_above_hull_eV": 0.004,
+  "match": 0.007,
+  "method": 5,
+  "status": "likely unstable"
+ },
+ "Ba2Ce0.1Lu0.9Cu4N1.6O6.4": {
+  "by": "shard 0",
+  "cell_atoms": 120,
+  "checked": "2026-12-24",
+  "computed_as": "Ba16CeLu7Cu32N13O51",
+  "e_above_hull_eV": 0.241,
   "host": "mp-6691",
   "host_e_above_hull_eV": 0.004,
   "match": 0.007,
@@ -34635,6 +34852,18 @@
   "method": 5,
   "status": "likely unstable"
  },
+ "Ba2La0.3375Pr0.1Y0.5625Cu2.1Ag0.9N1.4O5.6": {
+  "by": "shard 5",
+  "cell_atoms": 96,
+  "checked": "2026-12-24",
+  "computed_as": "Ba16La3PrY4Cu17Ag7(N5O19)2",
+  "e_above_hull_eV": 0.304,
+  "host": "mp-22215",
+  "host_e_above_hull_eV": 0.004,
+  "match": 0.029,
+  "method": 5,
+  "status": "likely unstable"
+ },
  "Ba2La0.3375Yb0.02Pr0.08Y0.5625Cu3N2.1O4.9": {
   "by": "shard 1",
   "cell_atoms": 96,
@@ -35901,6 +36130,18 @@
   "checked": "2026-11-24",
   "computed_as": "Ba12Sm6Ta4Cu12SnWO48",
   "e_above_hull_eV": 0.009,
+  "host": "mp-1173254",
+  "host_e_above_hull_eV": 0.007,
+  "match": 0.011,
+  "method": 5,
+  "status": "plausible"
+ },
+ "Ba2Sm1Ta0.64Nb0.16Cu2Sn0.2O8": {
+  "by": "shard 1",
+  "cell_atoms": 84,
+  "checked": "2026-12-24",
+  "computed_as": "Ba12Sm6Ta4NbCu12SnO48",
+  "e_above_hull_eV": 0.01,
   "host": "mp-1173254",
   "host_e_above_hull_eV": 0.007,
   "match": 0.011,
@@ -37887,6 +38128,18 @@
   ],
   "status": "plausible"
  },
+ "Ba2Y1Nb0.9Cu1.47Ag0.63O7.9": {
+  "by": "shard 5",
+  "cell_atoms": 28,
+  "checked": "2026-12-24",
+  "computed_as": "Ba4Y2Nb2Cu3AgO16",
+  "e_above_hull_eV": 0.055,
+  "host": "mp-1173261",
+  "host_e_above_hull_eV": 0.019,
+  "match": 0.043,
+  "method": 5,
+  "status": "plausible"
+ },
  "Ba2Y1Nb0.9Cu1.68Ag0.42O7.9": {
   "by": "shard 1",
   "cell_atoms": 56,
@@ -38425,6 +38678,18 @@
   "host": "mp-1228592",
   "method": 5,
   "status": "missing elemental reference"
+ },
+ "Ba8Cu4Bi2(BO7)3": {
+  "by": "shard 3",
+  "cell_atoms": 60,
+  "checked": "2026-12-24",
+  "computed_as": "Ba12Cu7Bi5(BO8)4",
+  "e_above_hull_eV": 0.175,
+  "host": "mp-1520951",
+  "host_e_above_hull_eV": 0.053,
+  "match": 0.143,
+  "method": 5,
+  "status": "likely unstable"
  },
  "Ba8Cu4Bi2(NO7)3": {
   "by": "shard 1",
@@ -44681,6 +44946,22 @@
   ],
   "status": "plausible"
  },
+ "Ca0.81Pr0.09Lu0.01Mg0.09Fe1.3As1.8O0.2": {
+  "by": "shard 2",
+  "cell_atoms": 30,
+  "checked": "2026-12-24",
+  "computed_as": "Ca6PrMgFe10As11O",
+  "e_above_hull_eV": 0.128,
+  "host": "mp-1068300",
+  "host_e_above_hull_eV": -0.056,
+  "match": 0.066,
+  "method": 5,
+  "omitted": [
+   "Ca",
+   "Lu"
+  ],
+  "status": "likely unstable"
+ },
  "Ca0.81Pr0.1Mg0.09Fe1.3As1.62Se0.18O0.2": {
   "by": "shard 4",
   "cell_atoms": 30,
@@ -45497,6 +45778,21 @@
   "method": 5,
   "status": "plausible"
  },
+ "Ca0.875Yb0.0125Pr0.1125Fe2Sb0.2As1.8": {
+  "by": "shard 2",
+  "cell_atoms": 40,
+  "checked": "2026-12-24",
+  "computed_as": "Ca7PrFe15SbAs16",
+  "e_above_hull_eV": -0.02,
+  "host": "mp-1068300",
+  "host_e_above_hull_eV": -0.056,
+  "match": 0.049,
+  "method": 5,
+  "omitted": [
+   "Yb"
+  ],
+  "status": "plausible"
+ },
  "Ca0.875Yb0.025Pr0.1Fe2Sb0.2As1.8": {
   "by": "shard 1",
   "cell_atoms": 40,
@@ -46154,6 +46450,12 @@
  "Ca0.8La0.2Fe0.978Sb0.4As1.6Rh0.022": {
   "by": "shard 3",
   "checked": "2026-11-13",
+  "method": 5,
+  "status": "closest host too different (Ca(FeAs)2)"
+ },
+ "Ca0.8La0.2Fe0.978Sb0.6As1.4Rh0.022": {
+  "by": "shard 0",
+  "checked": "2026-12-24",
   "method": 5,
   "status": "closest host too different (Ca(FeAs)2)"
  },
@@ -47571,6 +47873,21 @@
   "method": 5,
   "status": "closest host too different (SrLaNd(CuO3)2)"
  },
+ "Ca1.5Eu0.5Zn0.005Cu0.995Bi2O6": {
+  "by": "shard 5",
+  "cell_atoms": 22,
+  "checked": "2026-12-24",
+  "computed_as": "Ca3EuCu2(BiO3)4",
+  "e_above_hull_eV": 0.077,
+  "host": "mp-555827",
+  "host_e_above_hull_eV": 0.042,
+  "match": 0.002,
+  "method": 5,
+  "omitted": [
+   "Zn"
+  ],
+  "status": "plausible"
+ },
  "Ca1.5La0.35Ce0.15Zn0.005Cu0.995Bi2O6": {
   "by": "shard 5",
   "cell_atoms": 44,
@@ -47740,6 +48057,21 @@
   ],
   "status": "plausible"
  },
+ "Ca1.5La0.4Pr0.1Zn0.005Cu0.995Bi2O6": {
+  "by": "shard 5",
+  "cell_atoms": 66,
+  "checked": "2026-12-24",
+  "computed_as": "Ca9La2PrCu6(BiO3)12",
+  "e_above_hull_eV": 0.061,
+  "host": "mp-555827",
+  "host_e_above_hull_eV": 0.042,
+  "match": 0.029,
+  "method": 5,
+  "omitted": [
+   "Zn"
+  ],
+  "status": "plausible"
+ },
  "Ca1.5La0.4Sm0.1Zn0.005Cu0.995Bi2O6": {
   "by": "shard 5",
   "cell_atoms": 66,
@@ -47791,6 +48123,18 @@
   "host": "mp-555827",
   "method": 5,
   "status": "missing elemental reference"
+ },
+ "Ca1.5La0.5Cu2Pb1O6": {
+  "by": "shard 5",
+  "cell_atoms": 42,
+  "checked": "2026-12-24",
+  "computed_as": "Sr3Ca3La2Cu9Pb4O21",
+  "e_above_hull_eV": 0.049,
+  "host": "mp-1227647",
+  "host_e_above_hull_eV": 0.015,
+  "match": 0.343,
+  "method": 5,
+  "status": "plausible"
  },
  "Ca1.5La0.5Ga0.005Cu0.995Bi2O6": {
   "by": "shard 3",
@@ -51664,6 +52008,18 @@
   "method": 5,
   "status": "plausible"
  },
+ "Ca8.244Tb0.84Mg0.916Fe10Sb1.8As16.2Pt3": {
+  "by": "shard 4",
+  "cell_atoms": 48,
+  "checked": "2026-12-24",
+  "computed_as": "Ca7TbMgFe10Sb2(As8Pt)3",
+  "e_above_hull_eV": 0.108,
+  "host": "mp-1227730",
+  "host_e_above_hull_eV": 0.055,
+  "match": 0.082,
+  "method": 5,
+  "status": "plausible"
+ },
  "Ca8.38Ce1.134Nd0.486Fe10As18Pt2.1Au0.9": {
   "by": "shard 2",
   "checked": "2026-12-19",
@@ -51775,6 +52131,12 @@
  "Ca8.38La0.324Ce1.296Fe10Sb1.8As16.2Pt3": {
   "by": "shard 1",
   "checked": "2026-11-23",
+  "method": 5,
+  "status": "closest host too different (Ca4Fe3As8Pt)"
+ },
+ "Ca8.38La0.324Ce1.296Fe10Sb3.6As14.4Pt3": {
+  "by": "shard 0",
+  "checked": "2026-12-24",
   "method": 5,
   "status": "closest host too different (Ca4Fe3As8Pt)"
  },
@@ -52814,6 +53176,12 @@
  "Ce0.1Sm0.9Fe1As1N0.3O0.7F0.5": {
   "by": "shard 2",
   "checked": "2026-11-07",
+  "method": 5,
+  "status": "no host structure in Materials Project"
+ },
+ "Ce0.1Sm0.9Fe1As1S0.2O0.8F0.5": {
+  "by": "shard 2",
+  "checked": "2026-12-24",
   "method": 5,
   "status": "no host structure in Materials Project"
  },
@@ -54209,6 +54577,13 @@
   "match": 0.083,
   "method": 5,
   "status": "likely unstable"
+ },
+ "Ce0.7Gd0.3Fe1As0.85P0.15O0.665F0.335": {
+  "by": "shard 4",
+  "checked": "2026-12-24",
+  "host": "mp-1080105",
+  "method": 5,
+  "status": "missing elemental reference"
  },
  "Ce0.7Gd0.3Fe1As0.85P0.15O0.76F0.24": {
   "by": "shard 2",
@@ -55961,6 +56336,18 @@
   "checked": "2026-11-11",
   "computed_as": "Ce7LuFe8As9NO6",
   "e_above_hull_eV": 0.256,
+  "host": "mp-1080105",
+  "host_e_above_hull_eV": 0.0,
+  "match": 0.025,
+  "method": 5,
+  "status": "likely unstable"
+ },
+ "Ce0.9Lu0.1Fe1As1N0.089O0.801F0.11": {
+  "by": "shard 0",
+  "cell_atoms": 32,
+  "checked": "2026-12-24",
+  "computed_as": "Ce7LuFe8As8NO6F",
+  "e_above_hull_eV": 0.203,
   "host": "mp-1080105",
   "host_e_above_hull_eV": 0.0,
   "match": 0.025,
@@ -59602,6 +59989,13 @@
   "method": 5,
   "status": "missing elemental reference"
  },
+ "Dy1Fe1Ge0.09As0.81P0.1O0.9F0.1": {
+  "by": "shard 4",
+  "checked": "2026-12-24",
+  "host": "mp-1080453",
+  "method": 5,
+  "status": "missing elemental reference"
+ },
  "Dy1Fe1Ge0.16As0.64P0.2O0.9F0.1": {
   "by": "shard 1",
   "checked": "2026-11-16",
@@ -60263,6 +60657,18 @@
  "Er1Fe1As0.6N0.4O0.9F0.1": {
   "by": "shard 2",
   "checked": "2026-12-08",
+  "method": 5,
+  "status": "no host structure in Materials Project"
+ },
+ "Er1Fe1As0.6P0.28N0.12O0.9F0.1": {
+  "by": "shard 2",
+  "checked": "2026-12-24",
+  "method": 5,
+  "status": "no host structure in Materials Project"
+ },
+ "Er1Fe1As0.77P0.184H0.2N0.046O0.8": {
+  "by": "shard 0",
+  "checked": "2026-12-24",
   "method": 5,
   "status": "no host structure in Materials Project"
  },
@@ -61879,6 +62285,21 @@
   "method": 5,
   "status": "likely unstable"
  },
+ "Gd1Cr0.01Fe0.99As1O0.89F0.11": {
+  "by": "shard 4",
+  "cell_atoms": 32,
+  "checked": "2026-12-24",
+  "computed_as": "Gd8Fe8As8O7F",
+  "e_above_hull_eV": 0.217,
+  "host": "mp-1080453",
+  "host_e_above_hull_eV": 0.0,
+  "match": 0.01,
+  "method": 5,
+  "omitted": [
+   "Cr"
+  ],
+  "status": "likely unstable"
+ },
  "Gd1Fe0.95As1Ru0.05O0.68F0.32": {
   "by": "shard 3",
   "cell_atoms": 48,
@@ -62185,6 +62606,13 @@
   "by": "shard 4",
   "checked": "2026-11-09",
   "host": "mp-1080105",
+  "method": 5,
+  "status": "missing elemental reference"
+ },
+ "Gd1Fe1As0.8P0.2N0.18O0.72F0.1": {
+  "by": "shard 4",
+  "checked": "2026-12-24",
+  "host": "mp-1080453",
   "method": 5,
   "status": "missing elemental reference"
  },
@@ -65666,6 +66094,18 @@
   "checked": "2026-11-08",
   "method": 5,
   "status": "no host structure in Materials Project"
+ },
+ "Ho1Fe1Sb0.3As0.7O0.72F0.28": {
+  "by": "shard 0",
+  "cell_atoms": 24,
+  "checked": "2026-12-24",
+  "computed_as": "NdHo5Fe5SbAs5O6F",
+  "e_above_hull_eV": 0.261,
+  "host": "mp-1080453",
+  "host_e_above_hull_eV": 0.0,
+  "match": 0.167,
+  "method": 5,
+  "status": "likely unstable"
  },
  "Ho1Fe1Si0.03As0.9P0.07O0.9F0.1": {
   "by": "shard 3",
@@ -70016,6 +70456,22 @@
   ],
   "status": "plausible"
  },
+ "K0.5Ba0.5Fe1.9Sb0.2As1.8Os0.02Ru0.08": {
+  "by": "shard 0",
+  "cell_atoms": 30,
+  "checked": "2026-12-24",
+  "computed_as": "K3Ba3Fe11SbAs12",
+  "e_above_hull_eV": 0.025,
+  "host": "mp-1223766",
+  "host_e_above_hull_eV": -0.005,
+  "match": 0.076,
+  "method": 5,
+  "omitted": [
+   "Os",
+   "Ru"
+  ],
+  "status": "plausible"
+ },
  "K0.5Ba0.5Fe1.9Sb0.2As1.8Os0.03Ru0.07": {
   "by": "shard 4",
   "cell_atoms": 90,
@@ -71856,6 +72312,18 @@
   "checked": "2026-11-17",
   "computed_as": "LaTb2Y9Fe12As11H2O10F",
   "e_above_hull_eV": 0.23,
+  "host": "mp-1080453",
+  "host_e_above_hull_eV": 0.0,
+  "match": 0.033,
+  "method": 5,
+  "status": "likely unstable"
+ },
+ "La0.05Tm0.95Fe1As1H0.15O0.7F0.3": {
+  "by": "shard 4",
+  "cell_atoms": 48,
+  "checked": "2026-12-24",
+  "computed_as": "LaTm11Fe12As12HO8F3",
+  "e_above_hull_eV": 0.25,
   "host": "mp-1080453",
   "host_e_above_hull_eV": 0.0,
   "match": 0.033,
@@ -74424,6 +74892,12 @@
   "method": 5,
   "status": "no host structure in Materials Project"
  },
+ "La0.4Y0.35Ho0.15Tm0.1Fe1As1O0.85F0.15": {
+  "by": "shard 2",
+  "checked": "2026-12-24",
+  "method": 5,
+  "status": "no host structure in Materials Project"
+ },
  "La0.4Y0.35Ho0.1Er0.15Fe1As1O0.85F0.15": {
   "by": "shard 2",
   "checked": "2026-11-16",
@@ -74823,6 +75297,12 @@
  "La0.5Y0.45Ho0.05Fe1As1O0.595F0.405": {
   "by": "shard 4",
   "checked": "2026-11-12",
+  "method": 5,
+  "status": "no host structure in Materials Project"
+ },
+ "La0.5Y0.45Lu0.05Fe1As1N0.18O0.42": {
+  "by": "shard 0",
+  "checked": "2026-12-24",
   "method": 5,
   "status": "no host structure in Materials Project"
  },
@@ -75983,6 +76463,12 @@
   "method": 5,
   "status": "no host structure in Materials Project"
  },
+ "La1.2Gd2.8Fe2Te0.9As2O2.8F1.2": {
+  "by": "shard 4",
+  "checked": "2026-12-24",
+  "method": 5,
+  "status": "closest host too different (NdAsRuO)"
+ },
  "Li0.015La0.05Y0.95Fe1As1H0.135N0.3O0.7": {
   "by": "shard 2",
   "cell_atoms": 48,
@@ -76755,6 +77241,18 @@
   "method": 5,
   "status": "likely unstable"
  },
+ "Li0.15La0.595Y0.255Fe1As1O0.85F0.15": {
+  "by": "shard 2",
+  "cell_atoms": 32,
+  "checked": "2026-12-24",
+  "computed_as": "LiLa5Y2Fe8As8O7F",
+  "e_above_hull_eV": 0.223,
+  "host": "mp-1080453",
+  "host_e_above_hull_eV": 0.0,
+  "match": 0.03,
+  "method": 5,
+  "status": "likely unstable"
+ },
  "Li0.15La0.68Lu0.17Fe1As1O0.85F0.15": {
   "by": "shard 4",
   "cell_atoms": 24,
@@ -77091,6 +77589,12 @@
  "Li0.8Fe1.2H1Se0.84S0.112N0.2096O0.8384": {
   "by": "shard 0",
   "checked": "2026-11-26",
+  "method": 5,
+  "status": "closest host too different (LiMn3H6(SeO3)8)"
+ },
+ "Li0.8Fe1.2H1Se0.84S0.112N0.3Cl0.048O0.7": {
+  "by": "shard 2",
+  "checked": "2026-12-24",
   "method": 5,
   "status": "closest host too different (LiMn3H6(SeO3)8)"
  },
@@ -77448,6 +77952,12 @@
   "method": 5,
   "status": "closest host too different (Li2Mn3(SeO3)4)"
  },
+ "Li1Fe3As0.6Se1.4O1.6F0.4": {
+  "by": "shard 4",
+  "checked": "2026-12-24",
+  "method": 5,
+  "status": "closest host too different (Li2Mn3(SeO3)4)"
+ },
  "Li1Fe3As0.6Se1.4O1.8F0.2": {
   "by": "shard 0",
   "checked": "2026-11-17",
@@ -77501,6 +78011,21 @@
   "checked": "2026-11-20",
   "method": 5,
   "status": "closest host too different (Li2Mn3(SeO3)4)"
+ },
+ "Lu1Fe0.985As1Os0.0015Ru0.0135O0.89F0.11": {
+  "by": "shard 4",
+  "cell_atoms": 32,
+  "checked": "2026-12-24",
+  "computed_as": "Lu8Fe8As8O7F",
+  "e_above_hull_eV": 0.273,
+  "host": "mp-1080453",
+  "host_e_above_hull_eV": 0.0,
+  "match": 0.015,
+  "method": 5,
+  "omitted": [
+   "Os"
+  ],
+  "status": "likely unstable"
  },
  "Lu1Fe0.985As1Os0.003Ru0.012O0.89F0.11": {
   "by": "shard 0",
@@ -77583,6 +78108,18 @@
   "method": 5,
   "status": "likely unstable"
  },
+ "Lu1Fe0.985As1Ru0.015S0.178O0.712F0.11": {
+  "by": "shard 0",
+  "cell_atoms": 48,
+  "checked": "2026-12-24",
+  "computed_as": "Lu12Fe12As12S2O9F",
+  "e_above_hull_eV": 0.3,
+  "host": "mp-1080453",
+  "host_e_above_hull_eV": 0.0,
+  "match": 0.015,
+  "method": 5,
+  "status": "likely unstable"
+ },
  "Lu1Fe0.985As1Ru0.015S0.267O0.623F0.11": {
   "by": "shard 1",
   "cell_atoms": 32,
@@ -77598,6 +78135,13 @@
  "Lu1Fe1As0.72P0.1Se0.18O0.9F0.1": {
   "by": "shard 2",
   "checked": "2026-12-21",
+  "host": "mp-1080453",
+  "method": 5,
+  "status": "missing elemental reference"
+ },
+ "Lu1Fe1As0.72P0.2Se0.08O0.9F0.1": {
+  "by": "shard 2",
+  "checked": "2026-12-24",
   "host": "mp-1080453",
   "method": 5,
   "status": "missing elemental reference"
@@ -81454,6 +81998,12 @@
   "method": 5,
   "status": "no host structure in Materials Project"
  },
+ "Na0.35Sr0.33Ca1.32Cu0.8Ni0.2Br1Cl1O2": {
+  "by": "shard 4",
+  "checked": "2026-12-24",
+  "method": 5,
+  "status": "no host structure in Materials Project"
+ },
  "Na0.35Sr0.33Ca1.32Cu0.9Ag0.1Br1Cl1O2": {
   "by": "shard 3",
   "checked": "2026-12-16",
@@ -82399,6 +82949,21 @@
   "host_e_above_hull_eV": 0.0,
   "match": 0.025,
   "method": 5,
+  "status": "likely unstable"
+ },
+ "Nd0.1Sm0.9Fe0.99Ni0.01As1O0.704F0.296": {
+  "by": "shard 0",
+  "cell_atoms": 32,
+  "checked": "2026-12-24",
+  "computed_as": "NdSm7Fe8As8(O3F)2",
+  "e_above_hull_eV": 0.236,
+  "host": "mp-1079308",
+  "host_e_above_hull_eV": 0.0,
+  "match": 0.035,
+  "method": 5,
+  "omitted": [
+   "Ni"
+  ],
   "status": "likely unstable"
  },
  "Nd0.1Sm0.9Fe1As0.95P0.05N0.088O0.792F0.12": {
@@ -87889,6 +88454,18 @@
   "method": 5,
   "status": "likely unstable"
  },
+ "Pr0.2Ho0.8Fe1Sb0.1As0.9O0.9F0.1": {
+  "by": "shard 2",
+  "cell_atoms": 48,
+  "checked": "2026-12-24",
+  "computed_as": "Pr2NdHo9Fe11SbAs11O12F",
+  "e_above_hull_eV": 0.272,
+  "host": "mp-1080453",
+  "host_e_above_hull_eV": 0.0,
+  "match": 0.083,
+  "method": 5,
+  "status": "likely unstable"
+ },
  "Pr0.2Nd0.8Mn0.01Fe0.99As1O0.623F0.377": {
   "by": "shard 3",
   "cell_atoms": 24,
@@ -88261,6 +88838,12 @@
   "method": 5,
   "status": "no host structure in Materials Project"
  },
+ "Pr0.7Er0.3Fe1As1H0.6O0.48F0.12": {
+  "by": "shard 0",
+  "checked": "2026-12-24",
+  "method": 5,
+  "status": "no host structure in Materials Project"
+ },
  "Pr0.7Er0.3Fe1As1N0.17O0.68": {
   "by": "shard 2",
   "cell_atoms": 48,
@@ -88425,6 +89008,13 @@
   "match": 0.033,
   "method": 5,
   "status": "likely unstable"
+ },
+ "Pr0.7Lu0.3Fe1As0.9P0.08S0.02O0.9F0.1": {
+  "by": "shard 0",
+  "checked": "2026-12-24",
+  "host": "mp-1080453",
+  "method": 5,
+  "status": "missing elemental reference"
  },
  "Pr0.7Lu0.3Fe1As0.9P0.1O0.63F0.37": {
   "by": "shard 4",
@@ -89855,6 +90445,12 @@
   "method": 5,
   "status": "likely unstable"
  },
+ "Pr1.2Gd2.8Fe2Te0.92As2O2.88F1.12": {
+  "by": "shard 4",
+  "checked": "2026-12-24",
+  "method": 5,
+  "status": "no host structure in Materials Project"
+ },
  "Pr1Fe0.985As1Os0.0015Ru0.0135O0.89F0.11": {
   "by": "shard 5",
   "cell_atoms": 32,
@@ -90088,6 +90684,13 @@
  "Pr1Fe1As0.9P0.09N0.01O0.81F0.19": {
   "by": "shard 2",
   "checked": "2026-12-17",
+  "host": "mp-1080453",
+  "method": 5,
+  "status": "missing elemental reference"
+ },
+ "Pr1Fe1As0.9P0.09N0.28O0.63F0.1": {
+  "by": "shard 2",
+  "checked": "2026-12-24",
   "host": "mp-1080453",
   "method": 5,
   "status": "missing elemental reference"
@@ -91384,6 +91987,17 @@
   "host": "mp-1080453",
   "host_e_above_hull_eV": 0.0,
   "match": 0.025,
+  "method": 5,
+  "status": "likely unstable"
+ },
+ "Sm0.1Gd0.9Fe1As1O0.56F0.44": {
+  "cell_atoms": 48,
+  "checked": "2026-12-24",
+  "computed_as": "SmGd11Fe12As12O7F5",
+  "e_above_hull_eV": 0.22,
+  "host": "mp-1080453",
+  "host_e_above_hull_eV": 0.0,
+  "match": 0.017,
   "method": 5,
   "status": "likely unstable"
  },
@@ -93843,6 +94457,21 @@
   "checked": "2026-11-01",
   "computed_as": "Sm5HoFe6As6O5F",
   "e_above_hull_eV": 0.246,
+  "host": "mp-1079308",
+  "host_e_above_hull_eV": 0.0,
+  "match": 0.043,
+  "method": 5,
+  "omitted": [
+   "Mn"
+  ],
+  "status": "likely unstable"
+ },
+ "Sm0.8Ho0.2Mn0.01Fe0.99As1S0.176O0.704F0.12": {
+  "by": "shard 0",
+  "cell_atoms": 24,
+  "checked": "2026-12-24",
+  "computed_as": "Sm5HoFe6As6SO4F",
+  "e_above_hull_eV": 0.29,
   "host": "mp-1079308",
   "host_e_above_hull_eV": 0.0,
   "match": 0.043,
@@ -98615,6 +99244,12 @@
   "method": 5,
   "status": "no host structure in Materials Project"
  },
+ "Sr0.04Ca0.36Pr0.6Fe1Ge1F1": {
+  "by": "shard 2",
+  "checked": "2026-12-24",
+  "method": 5,
+  "status": "no host structure in Materials Project"
+ },
  "Sr0.04Ca0.36Sm0.6Fe1As1F1": {
   "by": "shard 2",
   "checked": "2026-11-03",
@@ -102854,6 +103489,18 @@
   "method": 5,
   "status": "plausible"
  },
+ "Sr1.25La0.6Gd0.15Cu1Bi0.5Au0.5O5": {
+  "by": "shard 3",
+  "cell_atoms": 54,
+  "checked": "2026-12-24",
+  "computed_as": "Sr7La4GdCu6Bi3(AuO10)3",
+  "e_above_hull_eV": 0.027,
+  "host": "mp-1173247",
+  "host_e_above_hull_eV": 0.027,
+  "match": 0.042,
+  "method": 5,
+  "status": "plausible"
+ },
  "Sr1.25La0.6Ho0.15Cu1Bi0.5Au0.5O5": {
   "by": "shard 3",
   "cell_atoms": 54,
@@ -103528,6 +104175,12 @@
  "Sr1.33Ce0.45Eu2.17Ho0.05Fe0.5Cu2.5O6.461F2.769": {
   "by": "shard 5",
   "checked": "2026-12-04",
+  "method": 5,
+  "status": "closest host too different (SrLa2(CuO3)2)"
+ },
+ "Sr1.33Ce0.45Eu2.17Lu0.05Fe0.5Cu2.5O7.384F1.846": {
+  "by": "shard 2",
+  "checked": "2026-12-24",
   "method": 5,
   "status": "closest host too different (SrLa2(CuO3)2)"
  },
@@ -104486,6 +105139,12 @@
   "method": 5,
   "status": "closest host too different (SrLaNd(CuO3)2)"
  },
+ "Sr1.45La0.48Gd1.95Tm0.12Cu1.75Ni0.75Pb0.5O1": {
+  "by": "shard 2",
+  "checked": "2026-12-24",
+  "method": 5,
+  "status": "closest host too different (SrLaNd(CuO3)2)"
+ },
  "Sr1.45La0.6Lu1.95Cu1.75Ag0.75Pb0.5O1": {
   "by": "shard 4",
   "checked": "2026-12-23",
@@ -104596,6 +105255,12 @@
    "Ce"
   ],
   "status": "plausible"
+ },
+ "Sr1.4Ca0.6Ce0.35Gd1.65Cu2Hg0.5Pb0.5O1": {
+  "by": "shard 1",
+  "checked": "2026-12-24",
+  "method": 5,
+  "status": "closest host too different (Sr2Y2Cu2O7)"
  },
  "Sr1.4Ca0.6Ce0.35Y1.65Cu2Bi1.2Pb0.8O8F2": {
   "by": "shard 2",
@@ -105724,6 +106389,18 @@
   "host": "mp-1042547",
   "host_e_above_hull_eV": 0.006,
   "match": 0.067,
+  "method": 5,
+  "status": "plausible"
+ },
+ "Sr1.4Ca0.6Eu1Fe1Cu1.6Ni0.4O7.51": {
+  "by": "shard 1",
+  "cell_atoms": 78,
+  "checked": "2026-12-24",
+  "computed_as": "Sr4Ca2Eu3Fe3Cu5NiO21",
+  "e_above_hull_eV": 0.011,
+  "host": "mp-1042547",
+  "host_e_above_hull_eV": 0.006,
+  "match": 0.044,
   "method": 5,
   "status": "plausible"
  },
@@ -108979,6 +109656,12 @@
   "method": 5,
   "status": "closest host too different (Sr5CeNd3Cu4PbO18)"
  },
+ "Sr1.5Ce0.85Y1.15Cu2Bi0.35Sb0.15O6.4F1.6": {
+  "by": "shard 5",
+  "checked": "2026-12-24",
+  "method": 5,
+  "status": "closest host too different (Sr5CeNd3Cu4PbO18)"
+ },
  "Sr1.5Ce0.85Y1.15Cu2Bi0.5O6.4F1.6": {
   "by": "shard 0",
   "checked": "2026-11-10",
@@ -109872,6 +110555,22 @@
    "In"
   ],
   "status": "plausible"
+ },
+ "Sr1.61La0.39In0.003Ga0.007Cu0.99Sb1.8Pb0.2O1": {
+  "by": "shard 3",
+  "cell_atoms": 66,
+  "checked": "2026-12-24",
+  "computed_as": "Sr10La2Cu6Sb11PbO36",
+  "e_above_hull_eV": 0.161,
+  "host": "mp-555827",
+  "host_e_above_hull_eV": 0.042,
+  "match": 0.04,
+  "method": 5,
+  "omitted": [
+   "Ga",
+   "In"
+  ],
+  "status": "likely unstable"
  },
  "Sr1.61La0.39Tl0.02Ga0.01Cu0.99Pb1.98O1": {
   "by": "shard 3",
@@ -112410,6 +113109,12 @@
   "method": 5,
   "status": "closest host too different (Sr2LaCu2(BiO4)2)"
  },
+ "Sr1.6La0.28Pr0.12Mn0.01Cu0.99Sb1.6Pb0.4O1": {
+  "by": "shard 4",
+  "checked": "2026-12-24",
+  "method": 5,
+  "status": "closest host too different (Sr2LaCu2(BiO4)2)"
+ },
  "Sr1.6La0.32Er0.08Mn0.01Cu0.99Pb2O1": {
   "by": "shard 0",
   "checked": "2026-12-22",
@@ -112527,6 +113232,12 @@
  "Sr1.6La0.4Mn0.01Cu0.99Sn0.12Sb1.6Pb0.28O1": {
   "by": "shard 1",
   "checked": "2026-12-21",
+  "method": 5,
+  "status": "closest host too different (Sr2LaCu2(BiO4)2)"
+ },
+ "Sr1.6La0.4Mn0.01Tl0.12Cu0.99Pb1.88O1": {
+  "by": "shard 5",
+  "checked": "2026-12-24",
   "method": 5,
   "status": "closest host too different (Sr2LaCu2(BiO4)2)"
  },
@@ -114841,6 +115552,21 @@
   ],
   "status": "plausible"
  },
+ "Sr1.98La0.02Gd0.7Er0.3Cu2Ru1O6.4F1.6": {
+  "by": "shard 1",
+  "cell_atoms": 56,
+  "checked": "2026-12-24",
+  "computed_as": "Sr8Gd3ErCu8Ru4(O13F3)2",
+  "e_above_hull_eV": 0.123,
+  "host": "mp-1194240",
+  "host_e_above_hull_eV": 0.007,
+  "match": 0.023,
+  "method": 5,
+  "omitted": [
+   "La"
+  ],
+  "status": "likely unstable"
+ },
  "Sr1.98La0.02Gd0.7Lu0.3Cu2Ru1N1.6O6.4": {
   "by": "shard 2",
   "cell_atoms": 56,
@@ -115547,6 +116273,12 @@
   "method": 5,
   "status": "closest host too different (SrLa2(CuO3)2)"
  },
+ "Sr1La0.8Ce0.2Y0.5Cu2Bi0.5O4.832F1.208": {
+  "by": "shard 5",
+  "checked": "2026-12-24",
+  "method": 5,
+  "status": "closest host too different (SrLa2(CuO3)2)"
+ },
  "Sr1La0.8Eu0.2Y0.5Cu2Bi0.5N1.208O4.832": {
   "by": "shard 4",
   "checked": "2026-12-13",
@@ -115628,6 +116360,12 @@
  "Sr1La1Er0.5Cu2Bi0.5O4.832F1.208": {
   "by": "shard 3",
   "checked": "2026-11-23",
+  "method": 5,
+  "status": "closest host too different (SrLa2(CuO3)2)"
+ },
+ "Sr1La1Eu0.15Y0.35Cu2Bi0.5N1.812O4.228": {
+  "by": "shard 2",
+  "checked": "2026-12-24",
   "method": 5,
   "status": "closest host too different (SrLa2(CuO3)2)"
  },
@@ -116908,6 +117646,12 @@
   "method": 5,
   "status": "closest host too different (Ba4Ce(CuO3)3)"
  },
+ "Sr2.5Ca0.4Tm0.6Cu2.1Hg0.4O5.6F1.4": {
+  "by": "shard 4",
+  "checked": "2026-12-24",
+  "method": 5,
+  "status": "closest host too different (Ba4Ce(CuO3)3)"
+ },
  "Sr2.5Ca0.4Y0.6Cu2.1Hg0.4N1.4O5.6": {
   "by": "shard 5",
   "checked": "2026-11-28",
@@ -117689,6 +118433,21 @@
   "method": 5,
   "omitted": [
    "Pr"
+  ],
+  "status": "likely unstable"
+ },
+ "Sr2Ca0.5La0.45Tm0.05Cu2Hg1O4.2F1.8": {
+  "by": "shard 3",
+  "cell_atoms": 26,
+  "checked": "2026-12-24",
+  "computed_as": "Sr4CaLaCu4Hg2(O5F2)2",
+  "e_above_hull_eV": 0.221,
+  "host": "mp-1218536",
+  "host_e_above_hull_eV": 0.001,
+  "match": 0.017,
+  "method": 5,
+  "omitted": [
+   "Tm"
   ],
   "status": "likely unstable"
  },
@@ -119868,6 +120627,22 @@
   ],
   "status": "likely unstable"
  },
+ "Sr2Ca1Co0.032Cu1.96Ni0.008Bi1.8Pb0.2O6.4F1.6": {
+  "by": "shard 3",
+  "cell_atoms": 60,
+  "checked": "2026-12-24",
+  "computed_as": "Sr8Ca4Cu8Bi7Pb(O13F3)2",
+  "e_above_hull_eV": 0.114,
+  "host": "mp-1218930",
+  "host_e_above_hull_eV": 0.02,
+  "match": 0.026,
+  "method": 5,
+  "omitted": [
+   "Co",
+   "Ni"
+  ],
+  "status": "plausible"
+ },
  "Sr2Ca1Co0.036Cu1.96Bi1.8Rh0.004Pb0.2O6.4F1.6": {
   "by": "shard 2",
   "cell_atoms": 60,
@@ -121258,6 +122033,11 @@
   "method": 5,
   "status": "closest host too different (SrCaO2)"
  },
+ "Sr2Ca2.65Tb0.105Y0.245Tl0.16Hg0.64Mo0.2O6": {
+  "checked": "2026-12-24",
+  "method": 5,
+  "status": "closest host too different (SrCaO2)"
+ },
  "Sr2Ca2.65Tb0.105Y0.245Tl0.24Hg0.56Mo0.2O6": {
   "checked": "2026-11-01",
   "method": 5,
@@ -122492,6 +123272,12 @@
   "method": 5,
   "status": "closest host too different (Sr2Y2Cu2O7)"
  },
+ "Sr2Ce0.2Eu1.8Tl0.5Cu1.6Ag0.4Pb0.5O7.2F1.8": {
+  "by": "shard 5",
+  "checked": "2026-12-24",
+  "method": 5,
+  "status": "closest host too different (Sr2Y2Cu2O7)"
+ },
  "Sr2Ce0.2Eu1.8Tl0.5Cu2Pb0.5O7.2F1.8": {
   "by": "shard 0",
   "checked": "2026-11-12",
@@ -122523,6 +123309,12 @@
  "Sr2Ce0.32Pr0.08Sm1.6Ti1Cu2O7F3": {
   "by": "shard 2",
   "checked": "2026-11-27",
+  "method": 5,
+  "status": "closest host too different (Sr6La3Ti3Cu3O20)"
+ },
+ "Sr2Ce0.32Sm1.6Dy0.08Ti1Cu2O8F2": {
+  "by": "shard 5",
+  "checked": "2026-12-24",
   "method": 5,
   "status": "closest host too different (Sr6La3Ti3Cu3O20)"
  },
@@ -124004,6 +124796,18 @@
   "match": 0.013,
   "method": 5,
   "status": "likely unstable"
+ },
+ "Sr2Ce0.6Sm0.98Dy0.42Cu2Ru1O8F2": {
+  "by": "shard 0",
+  "cell_atoms": 136,
+  "checked": "2026-12-24",
+  "computed_as": "Sr16Ce5Sm8Dy3Cu16Ru8(O4F)16",
+  "e_above_hull_eV": 0.115,
+  "host": "mp-1218787",
+  "host_e_above_hull_eV": 0.029,
+  "match": 0.013,
+  "method": 5,
+  "status": "plausible"
  },
  "Sr2Ce0.6Sm1.12Dy0.28Cu2Ru1O7F3": {
   "by": "shard 5",
@@ -126058,6 +126862,21 @@
   "method": 5,
   "status": "likely unstable"
  },
+ "Sr2Er1Co0.01Cu2Ru0.99O6.4F1.6": {
+  "by": "shard 1",
+  "cell_atoms": 28,
+  "checked": "2026-12-24",
+  "computed_as": "Sr4Er2Cu4Ru2O13F3",
+  "e_above_hull_eV": 0.132,
+  "host": "mp-1194240",
+  "host_e_above_hull_eV": 0.007,
+  "match": 0.003,
+  "method": 5,
+  "omitted": [
+   "Co"
+  ],
+  "status": "likely unstable"
+ },
  "Sr2Er1Cu1.4Ag0.6Ru0.9O5.46F2.34": {
   "by": "shard 2",
   "cell_atoms": 30,
@@ -127572,6 +128391,13 @@
   ],
   "status": "likely unstable"
  },
+ "Sr2Gd0.7Er0.3Ta0.05Cu2Os0.95O1": {
+  "by": "shard 5",
+  "checked": "2026-12-24",
+  "host": "mp-1194240",
+  "method": 5,
+  "status": "doping level needs too large a cell"
+ },
  "Sr2Gd0.7Lu0.3Co0.01Cu2Os0.99O8": {
   "by": "shard 2",
   "cell_atoms": 56,
@@ -128444,6 +129270,12 @@
   ],
   "status": "likely unstable"
  },
+ "Sr2La0.04Ce0.16Eu1.8Tl0.5Cu2Pb0.5O7.2F1.8": {
+  "by": "shard 0",
+  "checked": "2026-12-24",
+  "method": 5,
+  "status": "closest host too different (Sr2Y2Cu2O7)"
+ },
  "Sr2La0.05Ce0.45Nd1.5Ta1Cu2O7F3": {
   "by": "shard 1",
   "cell_atoms": 56,
@@ -128704,6 +129536,18 @@
   "match": 0.092,
   "method": 5,
   "status": "plausible"
+ },
+ "Sr2La0.3997Ce0.6003Cu2Hg1O4.2F1.8": {
+  "by": "shard 4",
+  "cell_atoms": 104,
+  "checked": "2026-12-24",
+  "computed_as": "Sr16La3Ce5Cu16Hg8O39F17",
+  "e_above_hull_eV": 0.212,
+  "host": "mp-1218486",
+  "host_e_above_hull_eV": 0.0,
+  "match": 0.008,
+  "method": 5,
+  "status": "likely unstable"
  },
  "Sr2La0.39Ce0.7Y0.91Ti0.25Cu2.75N2.613O6.097": {
   "by": "shard 4",
@@ -129631,6 +130475,12 @@
   "method": 5,
   "status": "closest host too different (SrLaNd(CuO3)2)"
  },
+ "Sr2La0.99Ce1.809Lu0.201Cu2.75Mo0.25N2.2O8.8": {
+  "by": "shard 4",
+  "checked": "2026-12-24",
+  "method": 5,
+  "status": "closest host too different (SrLaNd(CuO3)2)"
+ },
  "Sr2La0.99Ce1.809Lu0.201Cu2.75Mo0.25O8.8F2.2": {
   "by": "shard 0",
   "checked": "2026-11-08",
@@ -130218,6 +131068,18 @@
   "host": "mp-1208833",
   "host_e_above_hull_eV": 0.062,
   "match": 0.111,
+  "method": 5,
+  "status": "likely unstable"
+ },
+ "Sr2La1Zn0.2Cu1.8Hg1O4.2F1.8": {
+  "by": "shard 5",
+  "cell_atoms": 76,
+  "checked": "2026-12-24",
+  "computed_as": "Sr12La6Tl4ZnCu11Hg2(O7F3)4",
+  "e_above_hull_eV": 0.186,
+  "host": "mp-1208833",
+  "host_e_above_hull_eV": 0.062,
+  "match": 0.233,
   "method": 5,
   "status": "likely unstable"
  },
@@ -131020,6 +131882,18 @@
   "host": "mp-1194240",
   "host_e_above_hull_eV": 0.007,
   "match": 0.023,
+  "method": 5,
+  "status": "likely unstable"
+ },
+ "Sr2Nd0.09Gd0.91Cu2Os0.1Ru0.9O6.4F1.6": {
+  "by": "shard 3",
+  "cell_atoms": 112,
+  "checked": "2026-12-24",
+  "computed_as": "Sr16NdGd7Cu16OsRu7O51F13",
+  "e_above_hull_eV": 0.141,
+  "host": "mp-1194240",
+  "host_e_above_hull_eV": 0.007,
+  "match": 0.02,
   "method": 5,
   "status": "likely unstable"
  },
@@ -132233,6 +133107,18 @@
   "method": 5,
   "status": "likely unstable"
  },
+ "Sr2Sm0.7Dy0.3Ta0.8Cu2Sn0.2O6.4F1.6": {
+  "by": "shard 5",
+  "cell_atoms": 84,
+  "checked": "2026-12-24",
+  "computed_as": "Sr12Sm4Dy2Ta5Cu12Sn(O19F5)2",
+  "e_above_hull_eV": 0.199,
+  "host": "mp-1173254",
+  "host_e_above_hull_eV": 0.007,
+  "match": 0.022,
+  "method": 5,
+  "status": "likely unstable"
+ },
  "Sr2Sm0.7Er0.3Ta0.8Cu2Sn0.2O6.4F1.6": {
   "by": "shard 1",
   "cell_atoms": 84,
@@ -132466,6 +133352,18 @@
   "match": 0.015,
   "method": 5,
   "status": "likely unstable"
+ },
+ "Sr2Sm1Cd0.67Cu2Bi0.23Pb0.1O5.6F1.4": {
+  "by": "shard 5",
+  "cell_atoms": 104,
+  "checked": "2026-12-24",
+  "computed_as": "Sr16Sm8Cd5Cu16Bi2PbO45F11",
+  "e_above_hull_eV": 0.107,
+  "host": "mp-1046311",
+  "host_e_above_hull_eV": 0.046,
+  "match": 0.015,
+  "method": 5,
+  "status": "plausible"
  },
  "Sr2Sm1Cu2Hg1O4.8F1.2": {
   "by": "shard 1",
@@ -133157,6 +134055,12 @@
   "method": 5,
   "status": "likely unstable"
  },
+ "Sr2Tb0.402Ce1.608Eu0.99Cu2.75Mo0.25O8.8F2.2": {
+  "by": "shard 2",
+  "checked": "2026-12-24",
+  "method": 5,
+  "status": "closest host too different (SrLaNd(CuO3)2)"
+ },
  "Sr2Tb0.402Ce1.608Nd0.99Cu2.75Mo0.25O7.7F3.3": {
   "by": "shard 2",
   "cell_atoms": 54,
@@ -133359,6 +134263,22 @@
   ],
   "status": "plausible"
  },
+ "Sr2Tb1Ta0.05Cu2Rh0.95O1": {
+  "by": "shard 4",
+  "cell_atoms": 28,
+  "checked": "2026-12-24",
+  "computed_as": "Sr2TbCu2RuO8",
+  "e_above_hull_eV": 0.005,
+  "host": "mp-1194240",
+  "host_e_above_hull_eV": 0.007,
+  "match": 0.333,
+  "method": 5,
+  "omitted": [
+   "Rh",
+   "Ta"
+  ],
+  "status": "plausible"
+ },
  "Sr2Tl0.1Cu1Pb0.9O3.5F1.5": {
   "by": "shard 0",
   "cell_atoms": 72,
@@ -133406,6 +134326,18 @@
   "match": 0.017,
   "method": 5,
   "status": "likely unstable"
+ },
+ "Sr2Tl0.2Cu1Pb0.8O4.5F0.5": {
+  "by": "shard 3",
+  "cell_atoms": 44,
+  "checked": "2026-12-24",
+  "computed_as": "Sr11TlCu4Pb4(O11F)2",
+  "e_above_hull_eV": 0.07,
+  "host": "mp-20659",
+  "host_e_above_hull_eV": 0.001,
+  "match": 0.1,
+  "method": 5,
+  "status": "plausible"
  },
  "Sr2Tl0.2Cu1Pb0.8O4F1": {
   "by": "shard 1",
@@ -134765,6 +135697,13 @@
   "method": 5,
   "status": "missing elemental reference"
  },
+ "Sr2Yb0.099Ce2.01Nd0.891Cu2.75Mo0.25O8.8F2.2": {
+  "by": "shard 3",
+  "checked": "2026-12-24",
+  "host": "mp-1228493",
+  "method": 5,
+  "status": "missing elemental reference"
+ },
  "Sr2Yb0.09Gd0.91Cu2Os1O8": {
   "by": "shard 5",
   "checked": "2026-12-17",
@@ -135113,6 +136052,13 @@
   "by": "shard 1",
   "checked": "2026-12-06",
   "host": "mp-18490",
+  "method": 5,
+  "status": "missing elemental reference"
+ },
+ "Sr2Yb0.5Y1.5Ta1Cu2O10": {
+  "by": "shard 2",
+  "checked": "2026-12-24",
+  "host": "mp-1173255",
   "method": 5,
   "status": "missing elemental reference"
  },
@@ -135600,6 +136546,12 @@
   "method": 5,
   "status": "closest host too different (Sr2CuO3)"
  },
+ "Sr3.2Ca0.8Cr0.6Cu2Si1Hg0.4O9": {
+  "by": "shard 5",
+  "checked": "2026-12-24",
+  "method": 5,
+  "status": "closest host too different (Sr2CuO3)"
+ },
  "Sr3.2Ca0.8Cu2Sb2C1I0.52O1": {
   "by": "shard 4",
   "checked": "2026-11-07",
@@ -135629,6 +136581,18 @@
   "checked": "2026-11-18",
   "method": 5,
   "status": "closest host too different (Sr2CuO3)"
+ },
+ "Sr3.2Ca0.8Tl0.56V0.2Cu2Pb0.24C1O10": {
+  "by": "shard 4",
+  "cell_atoms": 88,
+  "checked": "2026-12-24",
+  "computed_as": "Sr18Ca5TlVCu8Ni6Pb(CO11)4",
+  "e_above_hull_eV": 0.33,
+  "host": "mp-1304797",
+  "host_e_above_hull_eV": 0.0,
+  "match": 0.321,
+  "method": 5,
+  "status": "likely unstable"
  },
  "Sr3.2Ca0.8V0.06Cr0.54Cu2Hg0.4C1O9": {
   "by": "shard 5",
@@ -135705,6 +136669,12 @@
  "Sr4Cr0.6Cd0.12Cu2Hg0.28C1O7.2F1.8": {
   "by": "shard 0",
   "checked": "2026-11-26",
+  "method": 5,
+  "status": "closest host too different (Sr2CuO3)"
+ },
+ "Sr4Cr0.6Cu1.4Ag0.6Hg0.36Au0.04C1O9": {
+  "by": "shard 1",
+  "checked": "2026-12-24",
   "method": 5,
   "status": "closest host too different (Sr2CuO3)"
  },
@@ -136540,6 +137510,13 @@
  "SrCa4P2NO9": {
   "by": "shard 1",
   "checked": "2026-11-14",
+  "host": "mp-2605",
+  "method": 5,
+  "status": "missing elemental reference"
+ },
+ "SrCa4P2O7F3": {
+  "by": "shard 0",
+  "checked": "2026-12-24",
   "host": "mp-2605",
   "method": 5,
   "status": "missing elemental reference"
@@ -137717,6 +138694,12 @@
   "method": 5,
   "status": "likely unstable"
  },
+ "Tb0.8Y0.2Mn0.003Fe0.997As1O0.623F0.377": {
+  "by": "shard 4",
+  "checked": "2026-12-24",
+  "method": 5,
+  "status": "no host structure in Materials Project"
+ },
  "Tb0.8Yb0.2Fe1As1N0.085O0.765": {
   "by": "shard 5",
   "checked": "2026-11-16",
@@ -138443,6 +139426,18 @@
   "checked": "2026-12-24",
   "computed_as": "Tm4Fe4As4O3F",
   "e_above_hull_eV": 0.268,
+  "host": "mp-1080453",
+  "host_e_above_hull_eV": 0.0,
+  "match": 0.015,
+  "method": 5,
+  "status": "likely unstable"
+ },
+ "Tm1Fe0.985As1Ru0.015S0.178O0.712F0.11": {
+  "by": "shard 2",
+  "cell_atoms": 48,
+  "checked": "2026-12-24",
+  "computed_as": "Tm12Fe12As12S2O9F",
+  "e_above_hull_eV": 0.292,
   "host": "mp-1080453",
   "host_e_above_hull_eV": 0.0,
   "match": 0.015,
