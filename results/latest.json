@@ -12,8 +12,8 @@
    "mae_K_on_Tc_30K_plus": 11.0
   }
  },
- "n_candidates_new_systems": 292222,
- "structure_checks": 14755,
+ "n_candidates_new_systems": 293070,
+ "structure_checks": 14871,
  "lists": {
   "hits": [
    {
@@ -129,20 +129,6 @@
     "computed_as": "Ba4Sr8Ca4Nd2Cu12Hg3(BiO14)3"
    },
    {
-    "formula": "Ba2Ca0.8Y0.2Tl0.45V0.5Cu2Hg0.05O1",
-    "first_seen": "2026-11-04",
-    "pred_Tc_K": 108.2,
-    "uncertainty_K": 2.7,
-    "score": 105.5,
-    "vs_parent_K": 8.2,
-    "parent": "Sr2Ca0.8Y0.2Tl0.5V0.5Cu2O1",
-    "parent_Tc": 100.0,
-    "change": "Sr -> Ba; Tl partly -> Hg",
-    "stability": "plausible",
-    "e_above_hull_eV": 0.043,
-    "computed_as": "Ba24Ca10Y2Tl5V6Cu24HgO84"
-   },
-   {
     "formula": "Ba2Ca0.8Y0.2Tl0.4V0.5Cu2Hg0.1O1",
     "first_seen": "2026-11-03",
     "pred_Tc_K": 108.8,
@@ -154,6 +140,20 @@
     "change": "Sr -> Ba; Tl partly -> Hg",
     "stability": "plausible",
     "e_above_hull_eV": 0.018,
+    "computed_as": "Ba24Ca10Y2Tl5V6Cu24HgO84"
+   },
+   {
+    "formula": "Ba2Ca0.8Y0.2Tl0.45V0.5Cu2Hg0.05O1",
+    "first_seen": "2026-11-04",
+    "pred_Tc_K": 108.2,
+    "uncertainty_K": 2.7,
+    "score": 105.5,
+    "vs_parent_K": 8.2,
+    "parent": "Sr2Ca0.8Y0.2Tl0.5V0.5Cu2O1",
+    "parent_Tc": 100.0,
+    "change": "Sr -> Ba; Tl partly -> Hg",
+    "stability": "plausible",
+    "e_above_hull_eV": 0.043,
     "computed_as": "Ba24Ca10Y2Tl5V6Cu24HgO84"
    }
   ],
@@ -187,7 +187,7 @@
     "computed_as": "Ba11SrCa12Cu18Hg4(PbO24)2"
    },
    {
-    "formula": "Ba2Ca2Cu3Re0.16Hg0.8Os0.04O8",
+    "formula": "Ba2Ca2Cu3Re0.18Hg0.8Os0.02O8",
     "first_seen": "2026-10-28",
     "pred_Tc_K": 132.0,
     "uncertainty_K": 0.2,
@@ -201,7 +201,7 @@
     "computed_as": "Ba12Ca12Cu18ReHg5O48"
    },
    {
-    "formula": "Ba2Ca2Cu3Re0.16Hg0.8W0.04O8",
+    "formula": "Ba2Ca2Cu3Re0.18Hg0.8W0.02O8",
     "first_seen": "2026-10-28",
     "pred_Tc_K": 131.9,
     "uncertainty_K": 0.3,
@@ -213,20 +213,6 @@
     "stability": "plausible",
     "e_above_hull_eV": 0.072,
     "computed_as": "Ba12Ca12Cu18ReHg5O48"
-   },
-   {
-    "formula": "Ba2Ca2Tl0.085Cu3Re0.15Hg0.765O8",
-    "first_seen": "2026-11-08",
-    "pred_Tc_K": 132.3,
-    "uncertainty_K": 0.8,
-    "score": 131.5,
-    "vs_parent_K": 1.0,
-    "parent": "Ba1.66Sr0.34Ca2Cu3Re0.15Hg0.85O8",
-    "parent_Tc": 131.3,
-    "change": "Sr -> Ba; Hg partly -> Tl",
-    "stability": "plausible",
-    "e_above_hull_eV": 0.056,
-    "computed_as": "Ba16Ca16TlCu24Re(Hg3O32)2"
    },
    {
     "formula": "Ba2Ca2Cu3Re0.15Hg0.765Au0.085O8",
@@ -243,6 +229,20 @@
     "computed_as": "Ba16Ca16Cu24ReHg6AuO64"
    },
    {
+    "formula": "Ba2Ca2Tl0.085Cu3Re0.15Hg0.765O8",
+    "first_seen": "2026-11-08",
+    "pred_Tc_K": 132.3,
+    "uncertainty_K": 0.8,
+    "score": 131.5,
+    "vs_parent_K": 1.0,
+    "parent": "Ba1.66Sr0.34Ca2Cu3Re0.15Hg0.85O8",
+    "parent_Tc": 131.3,
+    "change": "Sr -> Ba; Hg partly -> Tl",
+    "stability": "plausible",
+    "e_above_hull_eV": 0.056,
+    "computed_as": "Ba16Ca16TlCu24Re(Hg3O32)2"
+   },
+   {
     "formula": "Ba2Ca2Tl0.08Cu3Hg0.72Bi0.015Sb0.05Pb0.135O8",
     "first_seen": "2026-10-29",
     "pred_Tc_K": 132.6,
@@ -257,20 +257,6 @@
     "computed_as": "Ba16Ca16TlCu24Hg6PbO64"
    },
    {
-    "formula": "Ba2Ca2Cu3Hg0.72Bi0.015Sb0.05Pb0.135Au0.08O8",
-    "first_seen": "2026-11-07",
-    "pred_Tc_K": 132.0,
-    "uncertainty_K": 1.0,
-    "score": 131.0,
-    "vs_parent_K": -1.0,
-    "parent": "Ba2Ca2Cu3Hg0.8Sb0.05Pb0.15O8",
-    "parent_Tc": 133.0,
-    "change": "Hg partly -> Au; Pb partly -> Bi",
-    "stability": "plausible",
-    "e_above_hull_eV": 0.007,
-    "computed_as": "Ba16Ca16Cu24Hg6PbAuO64"
-   },
-   {
     "formula": "Ba2Ca2Nb0.05Cu3Hg0.95O1",
     "first_seen": "2026-11-25",
     "pred_Tc_K": 131.6,
@@ -283,6 +269,20 @@
     "stability": "plausible",
     "e_above_hull_eV": 0.09,
     "computed_as": "Ba2Ca2Cu3HgO8"
+   },
+   {
+    "formula": "Ba2Ca2Cu3Hg0.72Bi0.015Sb0.05Pb0.135Au0.08O8",
+    "first_seen": "2026-11-07",
+    "pred_Tc_K": 132.0,
+    "uncertainty_K": 1.0,
+    "score": 131.0,
+    "vs_parent_K": -1.0,
+    "parent": "Ba2Ca2Cu3Hg0.8Sb0.05Pb0.15O8",
+    "parent_Tc": 133.0,
+    "change": "Hg partly -> Au; Pb partly -> Bi",
+    "stability": "plausible",
+    "e_above_hull_eV": 0.007,
+    "computed_as": "Ba16Ca16Cu24Hg6PbAuO64"
    },
    {
     "formula": "Ba2Ca2Cu3Hg0.665Bi0.01Sb0.04Au0.285O8",
@@ -329,7 +329,7 @@
     "computed_as": "Ba11SrCa12Cu18Hg4(PbO24)2"
    },
    {
-    "formula": "Ba2Ca2Cu3Re0.16Hg0.8Os0.04O8",
+    "formula": "Ba2Ca2Cu3Re0.18Hg0.8Os0.02O8",
     "first_seen": "2026-10-28",
     "pred_Tc_K": 132.0,
     "uncertainty_K": 0.2,
@@ -343,7 +343,7 @@
     "computed_as": "Ba12Ca12Cu18ReHg5O48"
    },
    {
-    "formula": "Ba2Ca2Cu3Re0.16Hg0.8W0.04O8",
+    "formula": "Ba2Ca2Cu3Re0.18Hg0.8W0.02O8",
     "first_seen": "2026-10-28",
     "pred_Tc_K": 131.9,
     "uncertainty_K": 0.3,
@@ -427,12 +427,12 @@
     "computed_as": "Ba2Ca2Cu3HgO8"
    },
    {
-    "formula": "Ba2Ca2Cu3Sn0.01Hg0.95Sb0.04O8",
+    "formula": "Ba2Ca2Cu3Sn0.005Hg0.95Sb0.045O8",
     "first_seen": "2026-10-28",
-    "pred_Tc_K": 131.7,
-    "uncertainty_K": 0.9,
+    "pred_Tc_K": 131.3,
+    "uncertainty_K": 0.5,
     "score": 130.8,
-    "vs_parent_K": -0.3,
+    "vs_parent_K": -0.7,
     "parent": "Ba2Ca2Cu3Hg0.95Sb0.05O8",
     "parent_Tc": 132.0,
     "change": "Sb partly -> Sn",
@@ -655,6 +655,48 @@
     "computed_as": "C15Br"
    },
    {
+    "formula": "Sr2Ca2.65Tm0.35Tl0.24Hg0.56Mo0.2O6",
+    "first_seen": "2026-12-26",
+    "pred_Tc_K": 76.3,
+    "uncertainty_K": 10.4,
+    "score": 65.9,
+    "vs_parent_K": -9.2,
+    "parent": "Sr2Ca2.65Y0.35Hg0.8Mo0.2O6",
+    "parent_Tc": 85.5,
+    "change": "Y -> Tm; Hg partly -> Tl",
+    "stability": "closest host too different (SrCaO2)",
+    "e_above_hull_eV": "",
+    "computed_as": ""
+   },
+   {
+    "formula": "Ba0.4Sr1.6Ca2Bi1.6Sb0.4O1",
+    "first_seen": "2026-12-26",
+    "pred_Tc_K": 86.9,
+    "uncertainty_K": 21.7,
+    "score": 65.2,
+    "vs_parent_K": -22.1,
+    "parent": "Sr2Ca2Bi2O",
+    "parent_Tc": 109.0,
+    "change": "Bi partly -> Sb; Sr partly -> Ba",
+    "stability": "plausible",
+    "e_above_hull_eV": 0.026,
+    "computed_as": "BaSr5Ca6Bi5SbO24"
+   },
+   {
+    "formula": "Sr2Ca2.65Dy0.35Tl0.24Hg0.56Mo0.2O6",
+    "first_seen": "2026-12-26",
+    "pred_Tc_K": 76.7,
+    "uncertainty_K": 11.7,
+    "score": 65.0,
+    "vs_parent_K": -8.8,
+    "parent": "Sr2Ca2.65Y0.35Hg0.8Mo0.2O6",
+    "parent_Tc": 85.5,
+    "change": "Y -> Dy; Hg partly -> Tl",
+    "stability": "closest host too different (SrCaO2)",
+    "e_above_hull_eV": "",
+    "computed_as": ""
+   },
+   {
     "formula": "Sr2Ca2Bi1.6Sb0.4O1",
     "first_seen": "2026-12-26",
     "pred_Tc_K": 88.6,
@@ -681,48 +723,6 @@
     "stability": "plausible",
     "e_above_hull_eV": 0.001,
     "computed_as": "H16S7Cl"
-   },
-   {
-    "formula": "Ba0.6Sr1.4Ca2.65Y0.35Hg0.8Mo0.2O4.8F1.2",
-    "first_seen": "2026-12-26",
-    "pred_Tc_K": 72.7,
-    "uncertainty_K": 10.3,
-    "score": 62.4,
-    "vs_parent_K": -12.8,
-    "parent": "Sr2Ca2.65Y0.35Hg0.8Mo0.2O6",
-    "parent_Tc": 85.5,
-    "change": "Sr partly -> Ba; O partly -> F",
-    "stability": "closest host too different (SrCaO2)",
-    "e_above_hull_eV": "",
-    "computed_as": ""
-   },
-   {
-    "formula": "H2S0.9O0.1",
-    "first_seen": "2026-12-26",
-    "pred_Tc_K": 95.1,
-    "uncertainty_K": 33.0,
-    "score": 62.1,
-    "vs_parent_K": -27.4,
-    "parent": "H2S",
-    "parent_Tc": 122.5,
-    "change": "S partly -> O",
-    "stability": "plausible",
-    "e_above_hull_eV": 0.022,
-    "computed_as": "H16S7O"
-   },
-   {
-    "formula": "Ba0.6Sr1.4Ca2Bi1.4Sb0.6O1",
-    "first_seen": "2026-12-26",
-    "pred_Tc_K": 82.6,
-    "uncertainty_K": 20.6,
-    "score": 62.0,
-    "vs_parent_K": -26.4,
-    "parent": "Sr2Ca2Bi2O",
-    "parent_Tc": 109.0,
-    "change": "Sr partly -> Ba; Bi partly -> Sb",
-    "stability": "plausible",
-    "e_above_hull_eV": 0.053,
-    "computed_as": "BaSr2Ca3BiSbPbO12"
    }
   ]
  }
